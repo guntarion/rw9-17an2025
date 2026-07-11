@@ -1,0 +1,164 @@
+<style>
+  .penalty-aturan {
+    width: 1080px;
+    height: 1920px;
+    overflow: hidden;
+    box-sizing: border-box;
+    background: linear-gradient(180deg, #b01c1c 0%, #8f1616 100%);
+    font-family: 'Poppins', 'Inter', system-ui, sans-serif;
+    color: #fff;
+    padding: 64px 72px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .penalty-aturan__kicker {
+    margin: 0;
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: 8px;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.85);
+  }
+
+  .penalty-aturan__meta {
+    margin: 26px 0 0;
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 8px 20px;
+    background: rgba(0, 0, 0, 0.16);
+    border-left: 8px solid #a8e063;
+    border-radius: 16px;
+    padding: 24px 30px;
+    font-size: 29px;
+    line-height: 1.35;
+  }
+
+  .penalty-aturan__meta dt {
+    font-weight: 700;
+    color: #a8e063;
+  }
+
+  .penalty-aturan__meta dd {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.95);
+  }
+
+  .penalty-aturan__judul {
+    margin: 36px 0 8px;
+    text-align: center;
+    font-size: 64px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+  }
+
+  .penalty-aturan__garis {
+    width: 220px;
+    height: 4px;
+    margin: 0 auto 30px;
+    background: linear-gradient(90deg, transparent, #fff, transparent);
+  }
+
+  .penalty-aturan__list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    font-size: 31px;
+    line-height: 1.4;
+  }
+
+  .penalty-aturan__list li {
+    position: relative;
+    padding-left: 42px;
+  }
+
+  .penalty-aturan__list li::before {
+    content: '';
+    position: absolute;
+    left: 6px;
+    top: 15px;
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    background: #a8e063;
+  }
+
+  .penalty-aturan__list strong {
+    color: #a8e063;
+    font-weight: 700;
+  }
+
+  /* Kostum daster adalah ciri khas lomba ini — dibuat sebagai blok tersendiri. */
+  .penalty-aturan__daster {
+    margin-top: 28px;
+    border-radius: 20px;
+    background: #a8e063;
+    color: #1b2a4a;
+    padding: 26px 32px;
+    text-align: center;
+  }
+
+  .penalty-aturan__daster-label {
+    margin: 0;
+    font-size: 27px;
+    font-weight: 700;
+    letter-spacing: 6px;
+    color: rgba(27, 42, 74, 0.75);
+  }
+
+  .penalty-aturan__daster-teks {
+    margin: 6px 0 0;
+    font-size: 52px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+  .penalty-aturan__foot {
+    margin: auto 0 0;
+    padding-top: 28px;
+    text-align: center;
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: 6px;
+    color: rgba(255, 255, 255, 0.6);
+  }
+</style>
+
+<div class="penalty-aturan">
+  <p class="penalty-aturan__kicker">FUN PENALTY IBU-IBU</p>
+
+  <dl class="penalty-aturan__meta">
+    <dt>Pengawas</dt>
+    <dd>Bapak-bapak panitia / pihak netral</dd>
+    <dt>Waktu</dt>
+    <dd>Sabtu/Minggu, 1&ndash;2 &amp; 8&ndash;9 Agustus 2026, mulai 19.30 WIB</dd>
+    <dt>Final</dt>
+    <dd>Sabtu, 22 Agustus 2026 (Juara 1, 2, 3)</dd>
+    <dt>Lokasi</dt>
+    <dd>Taman Joglo RT.06</dd>
+  </dl>
+
+  <h2 class="penalty-aturan__judul">Detail Aturan</h2>
+  <div class="penalty-aturan__garis"></div>
+
+  <ul class="penalty-aturan__list">
+    <li>Pemain beregu: <strong>5 pemain</strong>, semuanya perempuan.</li>
+    <li>Tiap pemain mendapat <strong>3&times; tendangan</strong>, lalu memutar ke posisi belakang.</li>
+    <li>Pemenang ditentukan dari <strong>gol terbanyak</strong>. Bila skor sama, ada tambahan 1&times; tendangan tiap tim sampai ada keputusan.</li>
+    <li><strong>Teknis:</strong> menggiring dan menendang bola ke <strong>gawang kecil berjarak 5 meter</strong>, di sekitar area Grha RW IX.</li>
+    <li>Usia bebas, kecuali anak-anak dan manula yang memakai alat bantu. Pemain adalah warga setempat.</li>
+    <li>Pengambilan <strong>Juara 1, 2, dan 3</strong>.</li>
+  </ul>
+
+  <div class="penalty-aturan__daster">
+    <p class="penalty-aturan__daster-label">KOSTUM WAJIB</p>
+    <p class="penalty-aturan__daster-teks">Daster</p>
+  </div>
+
+  <p class="penalty-aturan__foot">RW IX REWWIN &middot; HUT RI KE-81</p>
+</div>

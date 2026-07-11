@@ -1,0 +1,231 @@
+<style>
+  .kupon {
+    width: 1080px;
+    height: 1920px;
+    overflow: hidden;
+    box-sizing: border-box;
+    background: linear-gradient(180deg, #b01c1c 0%, #8f1616 100%);
+    font-family: 'Poppins', 'Inter', system-ui, sans-serif;
+    color: #fff;
+    padding: 62px 70px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .kupon__kicker {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 8px;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.85);
+  }
+
+  .kupon__judul {
+    margin: 12px 0 6px;
+    text-align: center;
+    font-size: 62px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    line-height: 1.1;
+  }
+
+  .kupon__garis {
+    width: 240px;
+    height: 4px;
+    margin: 0 auto 30px;
+    background: linear-gradient(90deg, transparent, #a8e063, transparent);
+  }
+
+  /* Tabel bonus — elemen visual utama kartu. */
+  .kupon__tabel {
+    background: #fdf6ec;
+    color: #1b2a4a;
+    border-radius: 22px;
+    padding: 26px 30px 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.22);
+  }
+
+  .kupon__tabel-judul {
+    margin: 0 0 18px;
+    text-align: center;
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    color: #b01c1c;
+  }
+
+  .kupon__baris {
+    display: grid;
+    grid-template-columns: 1fr 60px 1fr;
+    align-items: center;
+    gap: 10px;
+    background: #fff;
+    border: 2px solid rgba(27, 42, 74, 0.08);
+    border-radius: 14px;
+    padding: 14px 20px;
+    font-size: 34px;
+    font-weight: 800;
+  }
+
+  .kupon__baris + .kupon__baris {
+    margin-top: 12px;
+  }
+
+  .kupon__baris--kepala {
+    background: transparent;
+    border: none;
+    padding: 0 20px 4px;
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: rgba(27, 42, 74, 0.6);
+    text-transform: uppercase;
+    box-shadow: none;
+  }
+
+  .kupon__panah {
+    text-align: center;
+    color: #b01c1c;
+  }
+
+  .kupon__bonus {
+    text-align: right;
+    color: #b01c1c;
+  }
+
+  .kupon__tabel-nb {
+    margin: 16px 0 0;
+    text-align: center;
+    font-size: 27px;
+    font-weight: 700;
+    color: #3c4a66;
+  }
+
+  .kupon__list {
+    margin: 30px 0 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    font-size: 29px;
+    line-height: 1.4;
+  }
+
+  .kupon__list li {
+    position: relative;
+    padding-left: 42px;
+  }
+
+  .kupon__list li::before {
+    content: '';
+    position: absolute;
+    left: 6px;
+    top: 14px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #a8e063;
+  }
+
+  .kupon__list strong {
+    color: #a8e063;
+    font-weight: 700;
+  }
+
+  .kupon__hadiah {
+    margin-top: 28px;
+    background: rgba(0, 0, 0, 0.2);
+    border-left: 8px solid #a8e063;
+    border-radius: 16px;
+    padding: 24px 30px;
+  }
+
+  .kupon__hadiah-judul {
+    margin: 0 0 10px;
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 4px;
+    color: #a8e063;
+  }
+
+  .kupon__hadiah p {
+    margin: 0;
+    font-size: 28px;
+    line-height: 1.45;
+    color: rgba(255, 255, 255, 0.95);
+  }
+
+  .kupon__hadiah b {
+    font-weight: 800;
+  }
+
+  .kupon__foot {
+    margin: auto 0 0;
+    padding-top: 26px;
+    text-align: center;
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: 6px;
+    color: rgba(255, 255, 255, 0.6);
+  }
+</style>
+
+<div class="kupon">
+  <p class="kupon__kicker">HUT RI KE-81 RW IX</p>
+  <h2 class="kupon__judul">Ketentuan Kupon Doorprize</h2>
+  <div class="kupon__garis"></div>
+
+  <div class="kupon__tabel">
+    <p class="kupon__tabel-judul">BONUS KUPON PANGGUNG GEMBIRA</p>
+
+    <div class="kupon__baris kupon__baris--kepala">
+      <span>Bendel GJS</span>
+      <span></span>
+      <span class="kupon__bonus" style="color: rgba(27,42,74,0.6)">Bonus kupon</span>
+    </div>
+
+    <div class="kupon__baris">
+      <span>3 bendel</span>
+      <span class="kupon__panah">&rarr;</span>
+      <span class="kupon__bonus">5 lembar</span>
+    </div>
+    <div class="kupon__baris">
+      <span>4 bendel</span>
+      <span class="kupon__panah">&rarr;</span>
+      <span class="kupon__bonus">10 lembar</span>
+    </div>
+    <div class="kupon__baris">
+      <span>5 bendel</span>
+      <span class="kupon__panah">&rarr;</span>
+      <span class="kupon__bonus">15 lembar</span>
+    </div>
+    <div class="kupon__baris">
+      <span>6 bendel</span>
+      <span class="kupon__panah">&rarr;</span>
+      <span class="kupon__bonus">20 lembar</span>
+    </div>
+
+    <p class="kupon__tabel-nb">Makin banyak, makin besar peluang menang.</p>
+  </div>
+
+  <ul class="kupon__list">
+    <li>Tiap RT <strong>wajib membeli minimal 3 bendel</strong> kupon Gerak Jalan Sehat (GJS).</li>
+    <li>Kotak kupon GJS diserahkan di <strong>4 titik point</strong>, bersamaan dengan lomba gerak jalan sehat.</li>
+    <li>Pengundian kupon <strong>GJS: Minggu pagi</strong>; pengundian kupon <strong>Panggung Gembira: Sabtu malam</strong>.</li>
+    <li>Kupon doorprize Panggung Gembira <strong>bukan milik perorangan</strong>, tetapi atas nama warga.</li>
+  </ul>
+
+  <div class="kupon__hadiah">
+    <p class="kupon__hadiah-judul">DOORPRIZE</p>
+    <p>
+      Sepeda motor <b>Yamaha Mio M3</b> &middot; Televisi <b>Polytron 32&quot;</b> &middot;
+      <b>Sepeda MTB</b> &middot; kipas angin &middot; blender &middot; magicom &middot;
+      kompor Rinai &middot; setrika &middot; berbagai <b>sembako</b>.
+    </p>
+  </div>
+
+  <p class="kupon__foot">RW IX REWWIN &middot; HUT RI KE-81</p>
+</div>

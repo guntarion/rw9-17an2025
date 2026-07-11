@@ -1,0 +1,116 @@
+<style>
+  .aturan {
+    width: 1080px;
+    height: 1920px;
+    overflow: hidden;
+    background: linear-gradient(180deg, #b01c1c 0%, #8f1616 100%);
+    font-family: 'Poppins', 'Inter', system-ui, sans-serif;
+    color: #fff;
+    padding: 70px 80px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .aturan__kicker {
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: 8px;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.85);
+  }
+
+  /* Blok "Waktu / Lokasi / Juri" — kunci–nilai yang sejajar rapi. */
+  .aturan__meta {
+    margin-top: 28px;
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 10px 20px;
+    background: rgba(0, 0, 0, 0.16);
+    border-left: 8px solid #a8e063;
+    border-radius: 16px;
+    padding: 28px 32px;
+    font-size: 30px;
+    line-height: 1.4;
+  }
+
+  .aturan__meta dt {
+    font-weight: 700;
+    color: #a8e063;
+  }
+
+  .aturan__meta dd {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.95);
+  }
+
+  .aturan__judul {
+    margin: 44px 0 8px;
+    text-align: center;
+    font-size: 66px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+  }
+
+  .aturan__garis {
+    width: 220px;
+    height: 4px;
+    margin: 0 auto 34px;
+    background: linear-gradient(90deg, transparent, #fff, transparent);
+  }
+
+  .aturan__list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    font-size: 32px;
+    line-height: 1.42;
+  }
+
+  .aturan__list li {
+    position: relative;
+    padding-left: 44px;
+  }
+
+  .aturan__list li::before {
+    content: '';
+    position: absolute;
+    left: 6px;
+    top: 16px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #a8e063;
+  }
+
+  .aturan__list strong {
+    color: #a8e063;
+    font-weight: 700;
+  }
+</style>
+
+<div class="aturan">
+  <p class="aturan__kicker">FUN VOLLEY</p>
+
+  <dl class="aturan__meta">
+    <dt>Waktu</dt>
+    <dd>Sabtu/Minggu 1–2 &amp; 8–9 Agustus, mulai 19.30 WIB</dd>
+    <dt>Final</dt>
+    <dd>Sabtu, 22 Agustus 2026 (Juara 1, 2, 3)</dd>
+    <dt>Lokasi</dt>
+    <dd>Taman Merak TK RT.05</dd>
+  </dl>
+
+  <h2 class="aturan__judul">Detail Aturan</h2>
+  <div class="aturan__garis"></div>
+
+  <ul class="aturan__list">
+    <li>Sistem pertandingan gugur; rally per game <strong>15 poin</strong>, menang 2× kemenangan.</li>
+    <li>1 tim = <strong>5 orang</strong> (3 putra, 2 putri); usia bebas.</li>
+    <li>Pakaian bebas &amp; rapi; pemain adalah warga setempat; wajib mengenakan sepatu.</li>
+    <li>Wasit bukan dari tim yang bermain; tiap pertandingan 1 wasit + 2 lines-man.</li>
+  </ul>
+</div>

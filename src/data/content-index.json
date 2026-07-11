@@ -1,0 +1,307 @@
+{
+  "generatedAt": "2026-07-11T13:44:32.762Z",
+  "posts": [
+    {
+      "slug": "kalender-kegiatan",
+      "title": "Kalender Kegiatan Agustus 2026",
+      "date": "2026-07-02",
+      "kind": "agenda",
+      "tags": [
+        "agenda",
+        "jadwal"
+      ],
+      "excerpt": "Seluruh rangkaian acara HUT RI ke-81 RW IX Rewwin, dari penilaian lingkungan sampai Panggung Gembira sebagai acara puncak.",
+      "pinned": true,
+      "cover": {
+        "type": "card",
+        "src": "cards/01-kalender.html",
+        "url": "/content/posts/kalender-kegiatan/cards/01-kalender.html"
+      },
+      "slideCount": 2,
+      "readingMinutes": 1,
+      "ogImage": "/content/posts/kalender-kegiatan/media/01-kalender.jpg"
+    },
+    {
+      "slug": "tema-hut-ri-81",
+      "title": "Tema HUT RI ke-81 RW IX — Green Creative",
+      "date": "2026-07-01",
+      "kind": "pengumuman",
+      "tags": [
+        "tema",
+        "green-creative"
+      ],
+      "excerpt": "Melestarikan seni budaya, menggerakkan UMKM, dan menumbuhkan semangat gotong royong melalui kreativitas bahan alam dan daur ulang.",
+      "pinned": true,
+      "cover": {
+        "type": "card",
+        "src": "cards/01-tema.html",
+        "url": "/content/posts/tema-hut-ri-81/cards/01-tema.html"
+      },
+      "slideCount": 3,
+      "readingMinutes": 1,
+      "ogImage": "/content/posts/tema-hut-ri-81/media/01-tema.jpg"
+    },
+    {
+      "slug": "ketentuan-kupon-doorprize",
+      "title": "Ketentuan Kupon Doorprize",
+      "date": "2026-07-10",
+      "kind": "pengumuman",
+      "tags": [
+        "doorprize",
+        "jalan-sehat",
+        "panggung-gembira",
+        "rt"
+      ],
+      "excerpt": "Tiap RT wajib membeli minimal 3 bendel kupon Gerak Jalan Sehat dan mendapat bonus kupon Panggung Gembira. Makin banyak, makin besar peluang menang.",
+      "pinned": false,
+      "cover": {
+        "type": "image",
+        "src": "media/01-doorprize.jpg",
+        "url": "/content/posts/ketentuan-kupon-doorprize/media/01-doorprize.jpg",
+        "width": 1080,
+        "height": 1920,
+        "alt": "Ketentuan Kupon Doorprize"
+      },
+      "slideCount": 2,
+      "readingMinutes": 1,
+      "ogImage": "/content/posts/ketentuan-kupon-doorprize/media/01-doorprize.jpg"
+    },
+    {
+      "slug": "panggung-gembira",
+      "title": "Panggung Gembira — Acara Puncak",
+      "date": "2026-07-09",
+      "kind": "agenda",
+      "tags": [
+        "agenda",
+        "panggung-gembira",
+        "acara-puncak"
+      ],
+      "excerpt": "Puncak kebersamaan, seluruh RT rasakan kegembiraan. Sabtu malam 29 & Minggu pagi 30 Agustus 2026 di Panggung Fasum Grha RW IX.",
+      "pinned": false,
+      "cover": {
+        "type": "image",
+        "src": "media/01-poster.jpg",
+        "url": "/content/posts/panggung-gembira/media/01-poster.jpg",
+        "width": 1080,
+        "height": 1920,
+        "alt": "Panggung Gembira — Acara Puncak"
+      },
+      "slideCount": 2,
+      "readingMinutes": 1,
+      "ogImage": "/content/posts/panggung-gembira/media/01-poster.jpg"
+    },
+    {
+      "slug": "maskot-jalan-sehat",
+      "title": "Lomba Maskot & Jalan Sehat",
+      "date": "2026-07-08",
+      "kind": "lomba",
+      "tags": [
+        "lomba",
+        "jalan-sehat",
+        "budaya",
+        "rt"
+      ],
+      "excerpt": "Melangkah bersama, lestarikan budaya Nusantara. Minggu 30 Agustus 2026, start ±06.00 WIB dari depan Masjid Agung At-Taqwa.",
+      "pinned": false,
+      "cover": {
+        "type": "image",
+        "src": "media/01-poster.jpg",
+        "url": "/content/posts/maskot-jalan-sehat/media/01-poster.jpg",
+        "width": 1080,
+        "height": 1920,
+        "alt": "Lomba Maskot & Jalan Sehat"
+      },
+      "slideCount": 4,
+      "readingMinutes": 2,
+      "ogImage": "/content/posts/maskot-jalan-sehat/media/01-poster.jpg"
+    },
+    {
+      "slug": "bazaar-stand-green-ukm",
+      "title": "Lomba Bazaar & Stand Green UKM",
+      "date": "2026-07-07",
+      "kind": "lomba",
+      "tags": [
+        "lomba",
+        "umkm",
+        "green-creative",
+        "rt"
+      ],
+      "excerpt": "Kreasi ramah lingkungan, UMKM warga RW IX kian gemilang. Bazaar Green UKM, Sabtu 29 Agustus 2026 di Sentra Kuliner Jl. Raya Merak.",
+      "pinned": false,
+      "cover": {
+        "type": "image",
+        "src": "media/01-poster.jpg",
+        "url": "/content/posts/bazaar-stand-green-ukm/media/01-poster.jpg",
+        "width": 1080,
+        "height": 1920,
+        "alt": "Lomba Bazaar & Stand Green UKM"
+      },
+      "slideCount": 3,
+      "readingMinutes": 1,
+      "ogImage": "/content/posts/bazaar-stand-green-ukm/media/01-poster.jpg"
+    },
+    {
+      "slug": "lomba-seni-budaya",
+      "title": "Lomba Seni & Budaya",
+      "date": "2026-07-06",
+      "kind": "lomba",
+      "tags": [
+        "lomba",
+        "seni-budaya",
+        "rt"
+      ],
+      "excerpt": "Lestarikan budaya, nyalakan karya warga. Baca puisi, tarian, dan drama beregu — Sabtu 15 Agustus 2026 di Grha RW IX. Pendaftaran ditutup 1 Agustus.",
+      "pinned": false,
+      "cover": {
+        "type": "image",
+        "src": "media/01-poster.jpg",
+        "url": "/content/posts/lomba-seni-budaya/media/01-poster.jpg",
+        "width": 1080,
+        "height": 1920,
+        "alt": "Lomba Seni & Budaya"
+      },
+      "slideCount": 3,
+      "readingMinutes": 1,
+      "ogImage": "/content/posts/lomba-seni-budaya/media/01-poster.jpg"
+    },
+    {
+      "slug": "lomba-fun-penalty-ibu-ibu",
+      "title": "Lomba Fun Penalty untuk Ibu-ibu",
+      "date": "2026-07-05",
+      "kind": "lomba",
+      "tags": [
+        "lomba",
+        "olahraga",
+        "ibu-ibu",
+        "rt"
+      ],
+      "excerpt": "Daster dikenakan, tendang ke gawang, ceria dirasakan bersamaan. Adu penalti beregu khusus ibu-ibu, final Sabtu 22 Agustus 2026.",
+      "pinned": false,
+      "cover": {
+        "type": "image",
+        "src": "media/01-poster.jpg",
+        "url": "/content/posts/lomba-fun-penalty-ibu-ibu/media/01-poster.jpg",
+        "width": 1080,
+        "height": 1920,
+        "alt": "Lomba Fun Penalty untuk Ibu-ibu"
+      },
+      "slideCount": 3,
+      "readingMinutes": 1,
+      "ogImage": "/content/posts/lomba-fun-penalty-ibu-ibu/media/01-poster.jpg"
+    },
+    {
+      "slug": "lomba-fun-volley",
+      "title": "Lomba Fun Volley",
+      "date": "2026-07-04",
+      "kind": "lomba",
+      "tags": [
+        "lomba",
+        "olahraga",
+        "rt"
+      ],
+      "excerpt": "Satu net, satu semangat, smash untuk kebersamaan. Turnamen bola voli antar-RT sistem gugur, final Sabtu 22 Agustus 2026.",
+      "pinned": false,
+      "cover": {
+        "type": "image",
+        "src": "media/01-poster.jpg",
+        "url": "/content/posts/lomba-fun-volley/media/01-poster.jpg",
+        "width": 1080,
+        "height": 1920,
+        "alt": "Lomba Fun Volley"
+      },
+      "slideCount": 3,
+      "readingMinutes": 1,
+      "ogImage": "/content/posts/lomba-fun-volley/media/01-poster.jpg"
+    },
+    {
+      "slug": "lomba-kebersihan-lingkungan",
+      "title": "Lomba Kebersihan Lingkungan",
+      "date": "2026-07-03",
+      "kind": "lomba",
+      "tags": [
+        "lomba",
+        "lingkungan",
+        "rt"
+      ],
+      "excerpt": "Lingkungan RT asri, warganya kian berseri. Penilaian berkelanjutan tiap akhir bulan, dengan finalisasi di Agustus oleh juri dari dinas terkait.",
+      "pinned": false,
+      "cover": {
+        "type": "image",
+        "src": "media/01-poster.jpg",
+        "url": "/content/posts/lomba-kebersihan-lingkungan/media/01-poster.jpg",
+        "width": 1080,
+        "height": 1920,
+        "alt": "Lomba Kebersihan Lingkungan"
+      },
+      "slideCount": 3,
+      "readingMinutes": 1,
+      "ogImage": "/content/posts/lomba-kebersihan-lingkungan/media/01-poster.jpg"
+    }
+  ],
+  "tags": [
+    {
+      "tag": "rt",
+      "count": 7
+    },
+    {
+      "tag": "lomba",
+      "count": 6
+    },
+    {
+      "tag": "agenda",
+      "count": 2
+    },
+    {
+      "tag": "green-creative",
+      "count": 2
+    },
+    {
+      "tag": "jalan-sehat",
+      "count": 2
+    },
+    {
+      "tag": "olahraga",
+      "count": 2
+    },
+    {
+      "tag": "panggung-gembira",
+      "count": 2
+    },
+    {
+      "tag": "acara-puncak",
+      "count": 1
+    },
+    {
+      "tag": "budaya",
+      "count": 1
+    },
+    {
+      "tag": "doorprize",
+      "count": 1
+    },
+    {
+      "tag": "ibu-ibu",
+      "count": 1
+    },
+    {
+      "tag": "jadwal",
+      "count": 1
+    },
+    {
+      "tag": "lingkungan",
+      "count": 1
+    },
+    {
+      "tag": "seni-budaya",
+      "count": 1
+    },
+    {
+      "tag": "tema",
+      "count": 1
+    },
+    {
+      "tag": "umkm",
+      "count": 1
+    }
+  ]
+}

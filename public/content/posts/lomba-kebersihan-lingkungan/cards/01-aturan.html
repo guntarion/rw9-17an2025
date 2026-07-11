@@ -1,0 +1,147 @@
+<style>
+  .lh-aturan {
+    width: 1080px;
+    height: 1920px;
+    overflow: hidden;
+    box-sizing: border-box;
+    background: linear-gradient(180deg, #b01c1c 0%, #8f1616 100%);
+    font-family: 'Poppins', 'Inter', system-ui, sans-serif;
+    color: #fff;
+    padding: 70px 76px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .lh-aturan__kicker {
+    margin: 0;
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: 8px;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.85);
+  }
+
+  .lh-aturan__meta {
+    margin: 28px 0 0;
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 10px 20px;
+    background: rgba(0, 0, 0, 0.16);
+    border-left: 8px solid #a8e063;
+    border-radius: 16px;
+    padding: 26px 32px;
+    font-size: 30px;
+    line-height: 1.38;
+  }
+
+  .lh-aturan__meta dt {
+    font-weight: 700;
+    color: #a8e063;
+  }
+
+  .lh-aturan__meta dd {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.95);
+  }
+
+  .lh-aturan__judul {
+    margin: 40px 0 8px;
+    text-align: center;
+    font-size: 64px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+  }
+
+  .lh-aturan__garis {
+    width: 220px;
+    height: 4px;
+    margin: 0 auto 34px;
+    background: linear-gradient(90deg, transparent, #fff, transparent);
+  }
+
+  .lh-aturan__list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    font-size: 32px;
+    line-height: 1.42;
+  }
+
+  .lh-aturan__list li {
+    position: relative;
+    padding-left: 44px;
+  }
+
+  .lh-aturan__list li::before {
+    content: '';
+    position: absolute;
+    left: 6px;
+    top: 16px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #a8e063;
+  }
+
+  .lh-aturan__list strong {
+    color: #a8e063;
+    font-weight: 700;
+  }
+
+  .lh-aturan__contoh {
+    margin: 14px 0 0;
+    padding-left: 30px;
+    font-size: 29px;
+    line-height: 1.4;
+    color: rgba(255, 255, 255, 0.88);
+  }
+
+  .lh-aturan__contoh li + li {
+    margin-top: 6px;
+  }
+
+  .lh-aturan__foot {
+    margin: auto 0 0;
+    padding-top: 30px;
+    text-align: center;
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: 6px;
+    color: rgba(255, 255, 255, 0.6);
+  }
+</style>
+
+<div class="lh-aturan">
+  <p class="lh-aturan__kicker">KEBERSIHAN LINGKUNGAN</p>
+
+  <dl class="lh-aturan__meta">
+    <dt>Waktu</dt>
+    <dd>Setiap akhir bulan, sesuai jadwal yang disosialisasikan</dd>
+    <dt>Penilai</dt>
+    <dd>Tim Penggerak Lingkungan RW IX; finalisasi Agustus oleh juri dari Dinas terkait</dd>
+    <dt>Lokasi</dt>
+    <dd>Lingkungan masing-masing RT</dd>
+  </dl>
+
+  <h2 class="lh-aturan__judul">Detail Aturan</h2>
+  <div class="lh-aturan__garis"></div>
+
+  <ul class="lh-aturan__list">
+    <li>Merupakan <strong>lanjutan berkelanjutan</strong> dari lomba lingkungan tahun 2025.</li>
+    <li>Aspek penilaian: <strong>kebersihan, kerapian, dan partisipasi warga</strong>. Contohnya:
+      <ul class="lh-aturan__contoh">
+        <li>Selokan terbuka harus bersih atau tertutup.</li>
+        <li>Tempat sampah dalam keadaan tertutup.</li>
+        <li>Daun-daun pohon di depan rumah bersih.</li>
+      </ul>
+    </li>
+    <li>Penilaian dilakukan oleh <strong>dewan juri dari dinas terkait</strong>, didampingi tim lingkungan RW dan Koordinator Lomba.</li>
+    <li>Dilakukan pada <strong>setiap akhir bulan</strong> berdasarkan jadwal yang disosialisasikan.</li>
+  </ul>
+
+  <p class="lh-aturan__foot">RW IX REWWIN &middot; HUT RI KE-81</p>
+</div>

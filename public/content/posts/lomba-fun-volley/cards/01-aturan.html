@@ -1,0 +1,135 @@
+<style>
+  .volley-aturan {
+    width: 1080px;
+    height: 1920px;
+    overflow: hidden;
+    box-sizing: border-box;
+    background: linear-gradient(180deg, #b01c1c 0%, #8f1616 100%);
+    font-family: 'Poppins', 'Inter', system-ui, sans-serif;
+    color: #fff;
+    padding: 64px 72px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .volley-aturan__kicker {
+    margin: 0;
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: 8px;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.85);
+  }
+
+  .volley-aturan__meta {
+    margin: 26px 0 0;
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 8px 20px;
+    background: rgba(0, 0, 0, 0.16);
+    border-left: 8px solid #a8e063;
+    border-radius: 16px;
+    padding: 24px 30px;
+    font-size: 29px;
+    line-height: 1.35;
+  }
+
+  .volley-aturan__meta dt {
+    font-weight: 700;
+    color: #a8e063;
+  }
+
+  .volley-aturan__meta dd {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.95);
+  }
+
+  .volley-aturan__judul {
+    margin: 36px 0 8px;
+    text-align: center;
+    font-size: 64px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+  }
+
+  .volley-aturan__garis {
+    width: 220px;
+    height: 4px;
+    margin: 0 auto 30px;
+    background: linear-gradient(90deg, transparent, #fff, transparent);
+  }
+
+  .volley-aturan__list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    font-size: 29px;
+    line-height: 1.35;
+  }
+
+  .volley-aturan__list li {
+    position: relative;
+    padding-left: 42px;
+  }
+
+  .volley-aturan__list li::before {
+    content: '';
+    position: absolute;
+    left: 6px;
+    top: 15px;
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    background: #a8e063;
+  }
+
+  .volley-aturan__list strong {
+    color: #a8e063;
+    font-weight: 700;
+  }
+
+  .volley-aturan__foot {
+    margin: auto 0 0;
+    padding-top: 28px;
+    text-align: center;
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: 6px;
+    color: rgba(255, 255, 255, 0.6);
+  }
+</style>
+
+<div class="volley-aturan">
+  <p class="volley-aturan__kicker">FUN VOLLEY</p>
+
+  <dl class="volley-aturan__meta">
+    <dt>Waktu</dt>
+    <dd>Sabtu/Minggu, 1&ndash;2 &amp; 8&ndash;9 Agustus 2026, mulai 19.30 WIB</dd>
+    <dt>Final</dt>
+    <dd>Sabtu, 22 Agustus 2026 (Juara 1, 2, 3)</dd>
+    <dt>Lokasi</dt>
+    <dd>Taman Merak TK RT.05</dd>
+    <dt>Wasit</dt>
+    <dd>Pihak netral, beserta lines-man</dd>
+  </dl>
+
+  <h2 class="volley-aturan__judul">Detail Aturan</h2>
+  <div class="volley-aturan__garis"></div>
+
+  <ul class="volley-aturan__list">
+    <li><strong>Sistem gugur</strong>; rally per game <strong>15 poin</strong>, menang 2&times; kemenangan. Bila sudah menang 2&times;, game ke-3 tidak dilanjutkan.</li>
+    <li><strong>1 tim = 5 orang</strong> (3 putra, 2 putri). Usia bebas, kecuali anak-anak dan manula yang memakai alat bantu.</li>
+    <li>Pergantian pemain bebas asalkan komposisi tetap <strong>3 putra &amp; 2 putri</strong>.</li>
+    <li>Lapangan sekitar <strong>4&times;5 meter</strong> per sisi; net ditutup kain agar antar-tim tidak saling melihat.</li>
+    <li>Pakaian bebas &amp; rapi, pemain adalah warga setempat, <strong>wajib mengenakan sepatu</strong>.</li>
+    <li>Konsumsi tim ditanggung <strong>RT masing-masing</strong> (bisa dibeli di sentra kuliner).</li>
+    <li><strong>Dilarang mengintimidasi lawan.</strong> Keributan diingatkan 2&times; (<strong>dua kartu kuning</strong>); bila berlanjut, ada potensi sanksi WO.</li>
+    <li>Wasit bukan dari tim yang bermain. Tiap pertandingan: <strong>1 wasit + 2 lines-man</strong>.</li>
+  </ul>
+
+  <p class="volley-aturan__foot">RW IX REWWIN &middot; HUT RI KE-81</p>
+</div>

@@ -1,0 +1,193 @@
+<style>
+  .bz-aturan {
+    box-sizing: border-box;
+    width: 1080px;
+    height: 1920px;
+    overflow: hidden;
+    background: linear-gradient(180deg, #b01c1c 0%, #8f1616 100%);
+    font-family: 'Poppins', 'Inter', system-ui, sans-serif;
+    color: #fff;
+    padding: 66px 80px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .bz-aturan *,
+  .bz-aturan *::before,
+  .bz-aturan *::after {
+    box-sizing: border-box;
+  }
+
+  .bz-aturan__kicker {
+    margin: 0;
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: 8px;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.85);
+  }
+
+  .bz-aturan__meta {
+    margin: 26px 0 0;
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 10px 20px;
+    background: rgba(0, 0, 0, 0.16);
+    border-left: 8px solid #a8e063;
+    border-radius: 16px;
+    padding: 26px 32px;
+    font-size: 29px;
+    line-height: 1.4;
+  }
+
+  .bz-aturan__meta dt {
+    font-weight: 700;
+    color: #a8e063;
+  }
+
+  .bz-aturan__meta dd {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.95);
+  }
+
+  .bz-aturan__judul {
+    margin: 34px 0 6px;
+    text-align: center;
+    font-size: 62px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+  }
+
+  .bz-aturan__garis {
+    width: 220px;
+    height: 4px;
+    margin: 0 auto 26px;
+    background: linear-gradient(90deg, transparent, #fff, transparent);
+  }
+
+  .bz-aturan__konsep {
+    background: rgba(168, 224, 99, 0.14);
+    border: 2px solid rgba(168, 224, 99, 0.5);
+    border-radius: 16px;
+    padding: 24px 30px;
+    font-size: 29px;
+    line-height: 1.42;
+  }
+
+  .bz-aturan__konsep strong {
+    color: #a8e063;
+    font-weight: 800;
+  }
+
+  .bz-aturan__bagian {
+    margin-top: 30px;
+  }
+
+  .bz-aturan__bagian-judul {
+    margin: 0 0 16px;
+    font-size: 34px;
+    font-weight: 800;
+    color: #a8e063;
+    line-height: 1.3;
+  }
+
+  .bz-aturan__list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    font-size: 30px;
+    line-height: 1.4;
+  }
+
+  .bz-aturan__list li {
+    position: relative;
+    padding-left: 42px;
+  }
+
+  .bz-aturan__list li::before {
+    content: '';
+    position: absolute;
+    left: 6px;
+    top: 15px;
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    background: #a8e063;
+  }
+
+  .bz-aturan__list strong {
+    color: #a8e063;
+    font-weight: 700;
+  }
+
+  .bz-aturan__catatan {
+    margin-top: 32px;
+    border-left: 8px solid #a8e063;
+    background: rgba(0, 0, 0, 0.18);
+    border-radius: 14px;
+    padding: 24px 28px;
+    font-size: 27px;
+    line-height: 1.4;
+    color: rgba(255, 255, 255, 0.92);
+  }
+
+  .bz-aturan__foot {
+    margin: auto 0 0;
+    padding-top: 26px;
+    text-align: center;
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: 6px;
+    color: rgba(255, 255, 255, 0.6);
+  }
+</style>
+
+<div class="bz-aturan">
+  <p class="bz-aturan__kicker">BAZAAR GREEN UKM</p>
+
+  <dl class="bz-aturan__meta">
+    <dt>Waktu</dt>
+    <dd>Sabtu, 29 Agustus 2026</dd>
+    <dt>Lokasi</dt>
+    <dd>Sentra Kuliner, Jl. Raya Merak</dd>
+    <dt>Penataan</dt>
+    <dd>Stand ditata pukul 06.00–15.00 WIB</dd>
+    <dt>Penilaian</dt>
+    <dd>Juri berkeliling pukul 15.30–16.30 WIB</dd>
+  </dl>
+
+  <h2 class="bz-aturan__judul">Detail Aturan</h2>
+  <div class="bz-aturan__garis"></div>
+
+  <p class="bz-aturan__konsep">
+    <strong>Green UKM</strong> = bisnis ramah lingkungan (UMKM Hijau) yang menerapkan prinsip
+    <strong>reduce, reuse, recycle</strong> — pengurangan emisi, bahan organik, dan daur ulang.
+  </p>
+
+  <div class="bz-aturan__bagian">
+    <h3 class="bz-aturan__bagian-judul">A. Kreasi Makanan, Kudapan &amp; Minuman Ramah Lingkungan</h3>
+    <ul class="bz-aturan__list">
+      <li>Tiap kategori menampilkan <strong>1 produk</strong> — total <strong>3 produk per RT</strong>.</li>
+      <li>Dinilai oleh <strong>Dinas Koperasi</strong>.</li>
+    </ul>
+  </div>
+
+  <div class="bz-aturan__bagian">
+    <h3 class="bz-aturan__bagian-judul">B. Stand Kreatif &amp; Produk UKM</h3>
+    <ul class="bz-aturan__list">
+      <li><strong>Kategori kostum:</strong> kreativitas memakai bahan limbah daur ulang dan/atau bahan tumbuhan.</li>
+      <li>Penilaian atas <strong>pemahaman produk</strong> yang dipamerkan, ditunjang visual cara pembuatan &amp; kriteria bahan baku.</li>
+      <li>Stand dan penjaga stand dinilai oleh <strong>perwakilan RT</strong>.</li>
+    </ul>
+  </div>
+
+  <p class="bz-aturan__catatan">
+    Undian tempat bazaar dilakukan saat PKK ibu-ibu, dipandu seksi bazaar.
+  </p>
+
+  <p class="bz-aturan__foot">RW IX REWWIN · HUT RI KE-81</p>
+</div>

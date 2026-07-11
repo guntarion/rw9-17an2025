@@ -1,0 +1,163 @@
+<style>
+  .bz-kriteria {
+    box-sizing: border-box;
+    width: 1080px;
+    height: 1920px;
+    overflow: hidden;
+    background: #fdf6ec;
+    font-family: 'Poppins', 'Inter', system-ui, sans-serif;
+    color: #1b2a4a;
+    padding: 70px 80px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .bz-kriteria *,
+  .bz-kriteria *::before,
+  .bz-kriteria *::after {
+    box-sizing: border-box;
+  }
+
+  .bz-kriteria__head {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+
+  .bz-kriteria__kicker {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 8px;
+    color: #b01c1c;
+  }
+
+  .bz-kriteria__judul {
+    margin: 10px 0 0;
+    font-size: 62px;
+    font-weight: 800;
+    text-transform: uppercase;
+  }
+
+  .bz-kriteria__list {
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+  }
+
+  .bz-kriteria__item {
+    background: #fff;
+    border-radius: 20px;
+    border: 2px solid rgba(27, 42, 74, 0.08);
+    box-shadow: 0 6px 18px rgba(27, 42, 74, 0.06);
+    padding: 28px 32px;
+  }
+
+  .bz-kriteria__item-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 20px;
+  }
+
+  .bz-kriteria__nama {
+    font-size: 36px;
+    font-weight: 800;
+  }
+
+  .bz-kriteria__bobot {
+    flex: none;
+    font-size: 34px;
+    font-weight: 800;
+    color: #b01c1c;
+    background: #fee2e2;
+    border-radius: 999px;
+    padding: 6px 24px;
+  }
+
+  .bz-kriteria__bar {
+    margin-top: 14px;
+    height: 12px;
+    border-radius: 999px;
+    background: rgba(27, 42, 74, 0.08);
+    overflow: hidden;
+  }
+
+  .bz-kriteria__bar span {
+    display: block;
+    height: 100%;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #b01c1c, #e23a3a);
+  }
+
+  .bz-kriteria__poin {
+    margin: 18px 0 0;
+    padding-left: 30px;
+    font-size: 28px;
+    line-height: 1.45;
+    color: #3c4a66;
+  }
+
+  .bz-kriteria__poin li + li {
+    margin-top: 8px;
+  }
+
+  .bz-kriteria__foot {
+    margin-top: auto;
+    padding-top: 30px;
+    text-align: center;
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: 6px;
+    color: rgba(27, 42, 74, 0.55);
+  }
+</style>
+
+<div class="bz-kriteria">
+  <div class="bz-kriteria__head">
+    <p class="bz-kriteria__kicker">BAZAAR GREEN UKM</p>
+    <h2 class="bz-kriteria__judul">Kriteria Penilaian</h2>
+  </div>
+
+  <div class="bz-kriteria__list">
+    <div class="bz-kriteria__item">
+      <div class="bz-kriteria__item-head">
+        <span class="bz-kriteria__nama">Kreativitas &amp; keunikan stan</span>
+        <span class="bz-kriteria__bobot">30%</span>
+      </div>
+      <div class="bz-kriteria__bar"><span style="width: 30%"></span></div>
+      <ul class="bz-kriteria__poin">
+        <li>Inovasi dekorasi stand memakai bahan alami yang ramah lingkungan.</li>
+        <li>Penampilan visual dan dekorasi yang menarik.</li>
+        <li>Ciri khas dekorasi yang mengangkat nilai budaya dan nasionalisme.</li>
+      </ul>
+    </div>
+
+    <div class="bz-kriteria__item">
+      <div class="bz-kriteria__item-head">
+        <span class="bz-kriteria__nama">Penjaga stand</span>
+        <span class="bz-kriteria__bobot">20%</span>
+      </div>
+      <div class="bz-kriteria__bar"><span style="width: 20%"></span></div>
+      <ul class="bz-kriteria__poin">
+        <li>Pakaian penjaga stand dari bahan ramah lingkungan dan estetik.</li>
+        <li>Penjaga stand maksimal 3 orang.</li>
+      </ul>
+    </div>
+
+    <div class="bz-kriteria__item">
+      <div class="bz-kriteria__item-head">
+        <span class="bz-kriteria__nama">Produk tradisional UKM</span>
+        <span class="bz-kriteria__bobot">50%</span>
+      </div>
+      <div class="bz-kriteria__bar"><span style="width: 50%"></span></div>
+      <ul class="bz-kriteria__poin">
+        <li>Variasi &amp; kreativitas produk makanan, kudapan, minuman ramah lingkungan.</li>
+        <li>Kualitas produk yang ditampilkan.</li>
+        <li>Presentasi produk berupa wawancara alur proses pembuatan.</li>
+        <li>Penyajian yang higienis dan menarik.</li>
+      </ul>
+    </div>
+  </div>
+
+  <p class="bz-kriteria__foot">RW IX REWWIN · HUT RI KE-81</p>
+</div>

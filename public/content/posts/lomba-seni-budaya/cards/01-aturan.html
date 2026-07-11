@@ -1,0 +1,140 @@
+<style>
+  .sb-aturan {
+    box-sizing: border-box;
+    width: 1080px;
+    height: 1920px;
+    overflow: hidden;
+    background: linear-gradient(180deg, #b01c1c 0%, #8f1616 100%);
+    font-family: 'Poppins', 'Inter', system-ui, sans-serif;
+    color: #fff;
+    padding: 70px 80px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .sb-aturan *,
+  .sb-aturan *::before,
+  .sb-aturan *::after {
+    box-sizing: border-box;
+  }
+
+  .sb-aturan__kicker {
+    margin: 0;
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: 8px;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.85);
+  }
+
+  .sb-aturan__meta {
+    margin: 28px 0 0;
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 10px 20px;
+    background: rgba(0, 0, 0, 0.16);
+    border-left: 8px solid #a8e063;
+    border-radius: 16px;
+    padding: 28px 32px;
+    font-size: 29px;
+    line-height: 1.4;
+  }
+
+  .sb-aturan__meta dt {
+    font-weight: 700;
+    color: #a8e063;
+  }
+
+  .sb-aturan__meta dd {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.95);
+  }
+
+  .sb-aturan__judul {
+    margin: 42px 0 8px;
+    text-align: center;
+    font-size: 66px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+  }
+
+  .sb-aturan__garis {
+    width: 220px;
+    height: 4px;
+    margin: 0 auto 34px;
+    background: linear-gradient(90deg, transparent, #fff, transparent);
+  }
+
+  .sb-aturan__list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    font-size: 32px;
+    line-height: 1.42;
+  }
+
+  .sb-aturan__list li {
+    position: relative;
+    padding-left: 44px;
+  }
+
+  .sb-aturan__list li::before {
+    content: '';
+    position: absolute;
+    left: 6px;
+    top: 16px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #a8e063;
+  }
+
+  .sb-aturan__list strong {
+    color: #a8e063;
+    font-weight: 700;
+  }
+
+  .sb-aturan__foot {
+    margin: auto 0 0;
+    padding-top: 30px;
+    text-align: center;
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: 6px;
+    color: rgba(255, 255, 255, 0.6);
+  }
+</style>
+
+<div class="sb-aturan">
+  <p class="sb-aturan__kicker">SENI &amp; BUDAYA</p>
+
+  <dl class="sb-aturan__meta">
+    <dt>Waktu</dt>
+    <dd>Sabtu, 15 Agustus 2026 — pukul 10.00 WIB</dd>
+    <dt>Lokasi</dt>
+    <dd>Grha RW IX</dd>
+    <dt>Pendaftaran</dt>
+    <dd>Paling lambat Sabtu, 1 Agustus 2026</dd>
+    <dt>Juri</dt>
+    <dd>2 orang dari SMKI/SMK (dewan juri eksternal)</dd>
+  </dl>
+
+  <h2 class="sb-aturan__judul">Detail Aturan</h2>
+  <div class="sb-aturan__garis"></div>
+
+  <ul class="sb-aturan__list">
+    <li><strong>Kategori:</strong> baca puisi beregu, tarian beregu, drama beregu, dan lain-lain.</li>
+    <li>Tiap regu beranggotakan <strong>minimal 3</strong> dan <strong>maksimal 10 orang</strong>.</li>
+    <li>Durasi penampilan tiap tim <strong>maksimal 15 menit</strong>.</li>
+    <li>Daftarkan peserta beserta jenis seni budayanya paling lambat <strong>1 Agustus 2026</strong>.</li>
+    <li>Penilaian oleh <strong>dewan juri eksternal</strong>, didampingi panitia tim lomba.</li>
+    <li>Aksesoris penunjang &amp; make up <strong>tidak diwajibkan</strong> dan tidak menjadi dasar penilaian.</li>
+    <li>Juara <strong>1, 2, 3</strong> tampil di <strong>Panggung Gembira</strong>, Sabtu malam 29 Agustus 2026.</li>
+  </ul>
+
+  <p class="sb-aturan__foot">RW IX REWWIN · HUT RI KE-81</p>
+</div>

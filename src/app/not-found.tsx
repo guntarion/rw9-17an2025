@@ -1,27 +1,19 @@
-import Image from 'next/image';
-import React from 'react';
-import ErrorImg from '/public/images/backgrounds/errorimg.svg';
-import { Button } from '@/components/ui/button';
 import Link from 'next/link';
-import type { Metadata } from 'next';
 
-export const metadata: Metadata = {
-  title: 'Error-404',
-};
-
-const Error = () => {
+export default function NotFound() {
   return (
-    <div className='h-screen flex items-center justify-center bg-background'>
-      <div className='text-center'>
-        <Image src={ErrorImg} alt='error' className='mb-4' />
-        <h1 className='text-4xl font-bold mb-6 text-foreground'>Opps!!!</h1>
-        <h6 className='text-xl text-muted-foreground'>This page you are looking for could not be found.</h6>
-        <Button asChild className='mt-6'>
-          <Link href='/'>Go Back to Home</Link>
-        </Button>
-      </div>
+    <div className="container flex min-h-[50vh] flex-col items-center justify-center py-16 text-center">
+      <p className="font-display text-6xl font-extrabold text-merah-700">404</p>
+      <h1 className="mt-4 font-display text-2xl font-bold">Halaman tidak ditemukan</h1>
+      <p className="mt-2 text-muted-foreground">
+        Tautan yang Anda buka mungkin sudah berubah atau salah ketik.
+      </p>
+      <Link
+        href="/"
+        className="mt-6 rounded-full bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground hover:opacity-90"
+      >
+        Kembali ke beranda
+      </Link>
     </div>
   );
-};
-
-export default Error;
+}

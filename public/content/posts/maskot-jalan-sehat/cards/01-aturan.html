@@ -1,0 +1,149 @@
+<style>
+  .maskot-aturan {
+    width: 1080px;
+    height: 1920px;
+    overflow: hidden;
+    box-sizing: border-box;
+    background: linear-gradient(180deg, #b01c1c 0%, #8f1616 100%);
+    font-family: 'Poppins', 'Inter', system-ui, sans-serif;
+    color: #fff;
+    padding: 70px 80px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .maskot-aturan__kicker {
+    margin: 0;
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: 8px;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.85);
+  }
+
+  .maskot-aturan__meta {
+    margin: 28px 0 0;
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 12px 24px;
+    background: rgba(0, 0, 0, 0.16);
+    border-left: 8px solid #a8e063;
+    border-radius: 16px;
+    padding: 28px 32px;
+    font-size: 29px;
+    line-height: 1.4;
+  }
+
+  .maskot-aturan__meta dt {
+    font-weight: 700;
+    color: #a8e063;
+  }
+
+  .maskot-aturan__meta dd {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.95);
+  }
+
+  .maskot-aturan__judul {
+    margin: 42px 0 8px;
+    text-align: center;
+    font-size: 64px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+  }
+
+  .maskot-aturan__garis {
+    width: 220px;
+    height: 4px;
+    margin: 0 auto 34px;
+    background: linear-gradient(90deg, transparent, #fff, transparent);
+  }
+
+  .maskot-aturan__list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    font-size: 31px;
+    line-height: 1.42;
+  }
+
+  .maskot-aturan__list li {
+    position: relative;
+    padding-left: 44px;
+  }
+
+  .maskot-aturan__list li::before {
+    content: '';
+    position: absolute;
+    left: 6px;
+    top: 16px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #a8e063;
+  }
+
+  .maskot-aturan__list strong {
+    color: #a8e063;
+    font-weight: 700;
+  }
+
+  .maskot-aturan__catatan {
+    margin-top: auto;
+    background: rgba(0, 0, 0, 0.18);
+    border-radius: 16px;
+    padding: 26px 30px;
+    font-size: 27px;
+    line-height: 1.42;
+    color: rgba(255, 255, 255, 0.92);
+  }
+
+  .maskot-aturan__catatan strong {
+    color: #a8e063;
+  }
+
+  .maskot-aturan__foot {
+    margin: 28px 0 0;
+    text-align: center;
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: 6px;
+    color: rgba(255, 255, 255, 0.6);
+  }
+</style>
+
+<div class="maskot-aturan">
+  <p class="maskot-aturan__kicker">MASKOT &amp; JALAN SEHAT</p>
+
+  <dl class="maskot-aturan__meta">
+    <dt>Waktu</dt>
+    <dd>Minggu, 30 Agustus 2026 — start &plusmn;06.00 WIB</dd>
+    <dt>Rute</dt>
+    <dd>Start depan Masjid Agung At-Taqwa &rarr; finish Grha RW IX</dd>
+    <dt>Peserta</dt>
+    <dd>Tiap RT: 1 maskot kostum daur ulang + 2 perwakilan baju adat</dd>
+  </dl>
+
+  <h2 class="maskot-aturan__judul">Detail Aturan</h2>
+  <div class="maskot-aturan__garis"></div>
+
+  <ul class="maskot-aturan__list">
+    <li>Diikuti <strong>seluruh warga</strong> di RT masing-masing.</li>
+    <li>Tiap RT menampilkan <strong>1 maskot + 2 perwakilan</strong> berkostum baju adat; peserta lain memakai baju/kaos sesuai ciri RT masing-masing.</li>
+    <li><strong>Maskot</strong> = warga yang dijadikan model untuk didandani; kreativitas berkesesuaian dengan baju adat berbahan <strong>organik &amp; daur ulang</strong>.</li>
+    <li>Maskot &amp; perwakilan budaya <strong>tidak dibatasi usia</strong>. Baju adat tiap RT ditetapkan lewat <strong>undian</strong> bersama.</li>
+    <li>Urutan penampilan lewat <strong>undian</strong>; pelaksanaan di Grha RW IX. Diambil <strong>Juara 1, 2, dan 3</strong>.</li>
+  </ul>
+
+  <p class="maskot-aturan__catatan">
+    Pelaksanaan melibatkan <strong>11 orang juri</strong> (tiap RT 1 perwakilan) dan
+    <strong>tim kotak kupon 8 orang</strong> yang dibagi ke <strong>4 titik</strong>: start,
+    Bunderan RT 10, Jl. Waru Indah, dan pertengahan Jl. Jatayu.
+  </p>
+
+  <p class="maskot-aturan__foot">RW IX REWWIN &middot; HUT RI KE-81</p>
+</div>

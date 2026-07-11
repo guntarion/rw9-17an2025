@@ -1,0 +1,187 @@
+<style>
+  .kal {
+    width: 1080px;
+    height: 1920px;
+    overflow: hidden;
+    background: #fdf6ec;
+    font-family: 'Poppins', 'Inter', system-ui, sans-serif;
+    color: #1b2a4a;
+    padding: 74px 74px 60px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .kal__head {
+    text-align: center;
+    margin-bottom: 42px;
+  }
+
+  .kal__judul {
+    margin: 0;
+    font-size: 76px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+
+  .kal__sub {
+    margin: 14px 0 0;
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #b01c1c;
+  }
+
+  .kal__list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .kal__item {
+    display: flex;
+    align-items: flex-start;
+    gap: 22px;
+    background: #fff;
+    border-radius: 18px;
+    border: 2px solid rgba(27, 42, 74, 0.08);
+    border-left: 12px solid #b01c1c;
+    box-shadow: 0 6px 18px rgba(27, 42, 74, 0.06);
+    padding: 24px 28px;
+  }
+
+  /* Acara puncak diberi aksen lime supaya langsung tertangkap mata. */
+  .kal__item--puncak {
+    border-left-color: #a8e063;
+    background: #f4fbe8;
+  }
+
+  .kal__emoji {
+    flex: none;
+    font-size: 46px;
+    line-height: 1.1;
+  }
+
+  .kal__isi {
+    flex: 1;
+  }
+
+  .kal__nama {
+    font-size: 38px;
+    font-weight: 800;
+    line-height: 1.2;
+  }
+
+  .kal__tag {
+    display: inline-block;
+    margin-left: 12px;
+    vertical-align: middle;
+    background: #a8e063;
+    color: #1b2a4a;
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    border-radius: 999px;
+    padding: 5px 16px;
+  }
+
+  .kal__waktu {
+    margin: 10px 0 0;
+    font-size: 30px;
+    font-weight: 700;
+    color: #b01c1c;
+  }
+
+  .kal__lokasi {
+    margin: 4px 0 0;
+    font-size: 28px;
+    line-height: 1.35;
+    color: #3c4a66;
+  }
+
+  .kal__foot {
+    margin-top: auto;
+    padding-top: 34px;
+    text-align: center;
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: 6px;
+    color: rgba(27, 42, 74, 0.55);
+  }
+</style>
+
+<div class="kal">
+  <div class="kal__head">
+    <h2 class="kal__judul">Kalender Kegiatan</h2>
+    <p class="kal__sub">Rangkaian Acara Agustus 2026 · RW IX Rewwin</p>
+  </div>
+
+  <div class="kal__list">
+    <div class="kal__item">
+      <span class="kal__emoji">🌿</span>
+      <div class="kal__isi">
+        <div class="kal__nama">Penilaian Lingkungan Terbaik</div>
+        <p class="kal__waktu">Fleksibel, sesuai jadwal yang disepakati</p>
+        <p class="kal__lokasi">Tiap lingkungan RT</p>
+      </div>
+    </div>
+
+    <div class="kal__item">
+      <span class="kal__emoji">🏐</span>
+      <div class="kal__isi">
+        <div class="kal__nama">Fun Volley</div>
+        <p class="kal__waktu">1, 2, 8, 9 Agustus · Final 22 Agustus</p>
+        <p class="kal__lokasi">Taman Merak TK RT.05</p>
+      </div>
+    </div>
+
+    <div class="kal__item">
+      <span class="kal__emoji">⚽</span>
+      <div class="kal__isi">
+        <div class="kal__nama">Fun Penalty untuk Ibu-ibu</div>
+        <p class="kal__waktu">1, 2, 8, 9 Agustus · Final 22 Agustus</p>
+        <p class="kal__lokasi">Taman Joglo RT.06</p>
+      </div>
+    </div>
+
+    <div class="kal__item">
+      <span class="kal__emoji">🎭</span>
+      <div class="kal__isi">
+        <div class="kal__nama">Lomba Seni &amp; Budaya</div>
+        <p class="kal__waktu">Sabtu, 15 Agustus</p>
+        <p class="kal__lokasi">Grha RW IX</p>
+      </div>
+    </div>
+
+    <div class="kal__item">
+      <span class="kal__emoji">🛒</span>
+      <div class="kal__isi">
+        <div class="kal__nama">Bazaar / Stand UKM Green</div>
+        <p class="kal__waktu">Sabtu, 29 Agustus</p>
+        <p class="kal__lokasi">Sentra Kuliner, Jl. Raya Merak</p>
+      </div>
+    </div>
+
+    <div class="kal__item">
+      <span class="kal__emoji">🚶</span>
+      <div class="kal__isi">
+        <div class="kal__nama">Maskot &amp; Jalan Sehat</div>
+        <p class="kal__waktu">Minggu, 30 Agustus</p>
+        <p class="kal__lokasi">Start di depan Masjid Agung At-Taqwa</p>
+      </div>
+    </div>
+
+    <div class="kal__item kal__item--puncak">
+      <span class="kal__emoji">🎤</span>
+      <div class="kal__isi">
+        <div class="kal__nama">
+          Panggung Gembira<span class="kal__tag">ACARA PUNCAK</span>
+        </div>
+        <p class="kal__waktu">Sabtu malam 29 &amp; Minggu pagi 30 Agustus</p>
+        <p class="kal__lokasi">Panggung Fasum Grha RW IX</p>
+      </div>
+    </div>
+  </div>
+
+  <p class="kal__foot">RW IX REWWIN · HUT RI KE-81</p>
+</div>

@@ -1,0 +1,151 @@
+<style>
+  .sb-kriteria {
+    box-sizing: border-box;
+    width: 1080px;
+    height: 1920px;
+    overflow: hidden;
+    background: #fdf6ec;
+    font-family: 'Poppins', 'Inter', system-ui, sans-serif;
+    color: #1b2a4a;
+    padding: 70px 80px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .sb-kriteria *,
+  .sb-kriteria *::before,
+  .sb-kriteria *::after {
+    box-sizing: border-box;
+  }
+
+  .sb-kriteria__head {
+    text-align: center;
+    margin-bottom: 44px;
+  }
+
+  .sb-kriteria__kicker {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 8px;
+    color: #b01c1c;
+  }
+
+  .sb-kriteria__judul {
+    margin: 10px 0 0;
+    font-size: 62px;
+    font-weight: 800;
+    text-transform: uppercase;
+  }
+
+  .sb-kriteria__blok {
+    background: #fff;
+    border-radius: 20px;
+    border: 2px solid rgba(27, 42, 74, 0.08);
+    box-shadow: 0 6px 18px rgba(27, 42, 74, 0.06);
+    padding: 34px 38px;
+  }
+
+  .sb-kriteria__blok + .sb-kriteria__blok {
+    margin-top: 30px;
+  }
+
+  .sb-kriteria__blok-judul {
+    margin: 0;
+    font-size: 40px;
+    font-weight: 800;
+    color: #b01c1c;
+  }
+
+  .sb-kriteria__poin {
+    margin: 24px 0 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    font-size: 31px;
+    line-height: 1.4;
+    color: #3c4a66;
+  }
+
+  .sb-kriteria__poin li {
+    position: relative;
+    padding-left: 42px;
+  }
+
+  .sb-kriteria__poin li::before {
+    content: '';
+    position: absolute;
+    left: 4px;
+    top: 15px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #b01c1c;
+  }
+
+  .sb-kriteria__teks {
+    margin: 22px 0 0;
+    font-size: 31px;
+    line-height: 1.45;
+    color: #3c4a66;
+  }
+
+  .sb-kriteria__catatan {
+    margin-top: 34px;
+    border-left: 8px solid #a8e063;
+    background: rgba(168, 224, 99, 0.16);
+    border-radius: 14px;
+    padding: 26px 30px;
+    font-size: 28px;
+    line-height: 1.42;
+    color: #1b2a4a;
+  }
+
+  .sb-kriteria__catatan strong {
+    font-weight: 800;
+  }
+
+  .sb-kriteria__foot {
+    margin: auto 0 0;
+    padding-top: 30px;
+    text-align: center;
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: 6px;
+    color: rgba(27, 42, 74, 0.55);
+  }
+</style>
+
+<div class="sb-kriteria">
+  <div class="sb-kriteria__head">
+    <p class="sb-kriteria__kicker">SENI &amp; BUDAYA</p>
+    <h2 class="sb-kriteria__judul">Kriteria Penilaian</h2>
+  </div>
+
+  <div class="sb-kriteria__blok">
+    <h3 class="sb-kriteria__blok-judul">Kriteria Umum</h3>
+    <ul class="sb-kriteria__poin">
+      <li>Kekompakan / keterpaduan gerak, bahasa tubuh &amp; mimik tutur kata.</li>
+      <li>Penghayatan &amp; ekspresi.</li>
+      <li>Kreativitas &amp; orisinalitas materi yang ditampilkan.</li>
+      <li>Karakteristik tema yang ditampilkan.</li>
+    </ul>
+  </div>
+
+  <div class="sb-kriteria__blok">
+    <h3 class="sb-kriteria__blok-judul">Kriteria Spesifik</h3>
+    <p class="sb-kriteria__teks">
+      Penilaian spesifik diberlakukan untuk masing-masing jenis seni &amp; budaya,
+      berdasarkan kebijakan dan kesepakatan dewan juri independen.
+    </p>
+  </div>
+
+  <div class="sb-kriteria__catatan">
+    <strong>Catatan:</strong> pada perlombaan 15 Agustus, aksesoris penunjang — termasuk
+    kostum dan make up — tidak menjadi dasar penilaian.
+  </div>
+
+  <p class="sb-kriteria__foot">RW IX REWWIN · HUT RI KE-81</p>
+</div>

@@ -1,0 +1,164 @@
+<style>
+  .kriteria {
+    width: 1080px;
+    height: 1920px;
+    overflow: hidden;
+    box-sizing: border-box;
+    background: #fdf6ec;
+    font-family: 'Poppins', 'Inter', system-ui, sans-serif;
+    color: #1b2a4a;
+    padding: 70px 80px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .kriteria__head {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+
+  .kriteria__kicker {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 8px;
+    color: #b01c1c;
+  }
+
+  .kriteria__judul {
+    margin: 10px 0 0;
+    font-size: 62px;
+    font-weight: 800;
+    text-transform: uppercase;
+  }
+
+  .kriteria__list {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .kriteria__item {
+    background: #fff;
+    border-radius: 20px;
+    border: 2px solid rgba(27, 42, 74, 0.08);
+    box-shadow: 0 6px 18px rgba(27, 42, 74, 0.06);
+    padding: 26px 32px;
+  }
+
+  .kriteria__item-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 20px;
+  }
+
+  .kriteria__nama {
+    font-size: 34px;
+    font-weight: 800;
+  }
+
+  .kriteria__bobot {
+    flex: none;
+    font-size: 34px;
+    font-weight: 800;
+    color: #b01c1c;
+    background: #fee2e2;
+    border-radius: 999px;
+    padding: 6px 24px;
+  }
+
+  .kriteria__bar {
+    margin-top: 14px;
+    height: 12px;
+    border-radius: 999px;
+    background: rgba(27, 42, 74, 0.08);
+    overflow: hidden;
+  }
+
+  .kriteria__bar span {
+    display: block;
+    height: 100%;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #b01c1c, #e23a3a);
+  }
+
+  .kriteria__poin {
+    margin: 18px 0 0;
+    padding-left: 30px;
+    font-size: 28px;
+    line-height: 1.45;
+    color: #3c4a66;
+  }
+
+  .kriteria__poin li + li {
+    margin-top: 8px;
+  }
+
+  .kriteria__foot {
+    margin: auto 0 0;
+    padding-top: 30px;
+    text-align: center;
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: 6px;
+    color: rgba(27, 42, 74, 0.55);
+  }
+</style>
+
+<div class="kriteria">
+  <div class="kriteria__head">
+    <p class="kriteria__kicker">MASKOT &amp; JALAN SEHAT</p>
+    <h2 class="kriteria__judul">Kriteria Penilaian</h2>
+  </div>
+
+  <div class="kriteria__list">
+    <div class="kriteria__item">
+      <div class="kriteria__item-head">
+        <span class="kriteria__nama">Kerapian &amp; kekompakan</span>
+        <span class="kriteria__bobot">20%</span>
+      </div>
+      <div class="kriteria__bar"><span style="width: 20%"></span></div>
+      <ul class="kriteria__poin">
+        <li>Keseragaman masing-masing RT menggunakan kostum identitas RT.</li>
+      </ul>
+    </div>
+
+    <div class="kriteria__item">
+      <div class="kriteria__item-head">
+        <span class="kriteria__nama">Semangat &amp; antusiasme</span>
+        <span class="kriteria__bobot">20%</span>
+      </div>
+      <div class="kriteria__bar"><span style="width: 20%"></span></div>
+      <ul class="kriteria__poin">
+        <li>Energi peserta dan partisipasi aktif sepanjang rute.</li>
+        <li>Alat pendukung penyemarak (bebas, tidak wajib).</li>
+      </ul>
+    </div>
+
+    <div class="kriteria__item">
+      <div class="kriteria__item-head">
+        <span class="kriteria__nama">Kreativitas &amp; penampilan</span>
+        <span class="kriteria__bobot">50%</span>
+      </div>
+      <div class="kriteria__bar"><span style="width: 50%"></span></div>
+      <ul class="kriteria__poin">
+        <li>Originalitas desain kostum MASKOT dari bahan organik dan daur ulang.</li>
+        <li>Kesesuaian dengan tema BAJU ADAT dan daya tarik visual keseluruhan tim.</li>
+      </ul>
+    </div>
+
+    <div class="kriteria__item">
+      <div class="kriteria__item-head">
+        <span class="kriteria__nama">Sportivitas</span>
+        <span class="kriteria__bobot">10%</span>
+      </div>
+      <div class="kriteria__bar"><span style="width: 10%"></span></div>
+      <ul class="kriteria__poin">
+        <li>Mengikuti rute dari start hingga finish.</li>
+      </ul>
+    </div>
+  </div>
+
+  <p class="kriteria__foot">RW IX REWWIN &middot; HUT RI KE-81</p>
+</div>
