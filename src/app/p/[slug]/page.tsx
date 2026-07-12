@@ -79,7 +79,9 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
         <h1 className="font-display text-3xl font-extrabold leading-tight md:text-4xl">
           {post.title}
         </h1>
-        <p className="text-lg text-muted-foreground">{post.excerpt}</p>
+        {/* Dibatasi 2 baris agar tinggi blok judul terduga — slide di bawahnya
+            harus tetap muat utuh dalam satu layar. Teks penuh tetap ada di body. */}
+        <p className="line-clamp-2 text-lg text-muted-foreground">{post.excerpt}</p>
       </header>
 
       <SlideCarousel slug={post.slug} title={post.title} slides={slides} />

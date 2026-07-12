@@ -70,6 +70,30 @@
     );
   }
 
+  /*
+   * Slide berasio 9:16 akan lebih tinggi dari layar bila dibiarkan selebar
+   * kolom teks. Lebarnya dikunci dari tinggi viewport agar satu slide utuh
+   * selalu muat tanpa perlu di-scroll — seperti panel Instagram.
+   *
+   * 20rem adalah jatah untuk header situs dan blok judul post di atas slide
+   * (cukup untuk judul dua baris); sisanya itulah tinggi maksimum slide, lalu
+   * dikali 9/16 jadi lebar. Deklarasi svh menimpa vh di peramban yang
+   * mendukungnya, supaya bilah alamat ponsel yang muncul-hilang tidak ikut
+   * memotong slide.
+   */
+  .slide-frame {
+    max-width: min(100%, calc((100vh - 20rem) * 0.5625));
+    max-width: min(100%, calc((100svh - 20rem) * 0.5625));
+  }
+
+  /* Di layar sempit, judul dan ringkasan membungkus jadi lebih banyak baris. */
+  @media (max-width: 640px) {
+    .slide-frame {
+      max-width: min(100%, calc((100vh - 22rem) * 0.5625));
+      max-width: min(100%, calc((100svh - 22rem) * 0.5625));
+    }
+  }
+
   .prose-post {
     @apply prose prose-slate dark:prose-invert max-w-none
       prose-headings:font-display prose-headings:font-bold

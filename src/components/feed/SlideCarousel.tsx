@@ -45,7 +45,7 @@ export default function SlideCarousel({ slug, title, slides }: SlideCarouselProp
   if (slides.length === 0) return null;
 
   return (
-    <div className="relative overflow-hidden rounded-2xl border bg-card shadow-sm">
+    <div className="slide-frame relative mx-auto overflow-hidden rounded-2xl border bg-card shadow-sm">
       <div
         ref={trackRef}
         onScroll={onScroll}
