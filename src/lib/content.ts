@@ -4,10 +4,15 @@ import path from 'node:path';
 import matter from 'gray-matter';
 
 import index from '@/data/content-index.json';
-import type { ContentIndex, Post, PostSummary, Slide } from '@/types/content';
+import type { AlbumPhoto, ContentIndex, Post, PostSummary, Slide } from '@/types/content';
 
 const contentIndex = index as ContentIndex;
 const POSTS_DIR = path.join(process.cwd(), 'public', 'content', 'posts');
+
+const IMAGE_RE = /\.(jpe?g|png|webp|avif|gif)$/i;
+const VIDEO_RE = /\.(mp4|webm)$/i;
+/** Poster milik videonya, bukan slide tersendiri. */
+const POSTER_RE = /\.poster\.jpg$/i;
 
 export function getAllPosts(): PostSummary[] {
   return contentIndex.posts;
@@ -71,7 +76,9 @@ async function resolveSlides(
       ? explicit
       : [
           ...(await list('cards')).filter((f) => f.endsWith('.html')),
-          ...(await list('media')).filter((f) => /\.(jpe?g|png|webp|avif|gif)$/i.test(f)),
+          ...(await list('media')).filter(
+            (f) => !POSTER_RE.test(f) && (IMAGE_RE.test(f) || VIDEO_RE.test(f)),
+          ),
         ];
 
   const sharp = (await import('sharp')).default;
@@ -81,6 +88,21 @@ async function resolveSlides(
       const url = `/content/posts/${slug}/${src}`;
       if (src.endsWith('.html')) return { type: 'card', src, url };
 
+      if (VIDEO_RE.test(src)) {
+        // Dimensi diambil dari poster — indexer sudah memastikan file itu ada.
+        const posterSrc = src.replace(/\.[^.]+$/, '.poster.jpg');
+        const meta = await sharp(path.join(dir, posterSrc)).metadata();
+        return {
+          type: 'video',
+          src,
+          url,
+          poster: `/content/posts/${slug}/${posterSrc}`,
+          width: meta.width ?? 1080,
+          height: meta.height ?? 1920,
+          alt: summary.title,
+        };
+      }
+
       const meta = await sharp(path.join(dir, src)).metadata();
       return {
         type: 'image',
@@ -89,6 +111,41 @@ async function resolveSlides(
         width: meta.width ?? 1080,
         height: meta.height ?? 1350,
         alt: summary.title,
+      };
+    }),
+  );
+}
+
+/**
+ * Baca album lengkap sebuah post dari `album/`. Sengaja tidak lewat manifest:
+ * album bisa ratusan foto, dan hanya halaman galeri yang membutuhkannya.
+ */
+export async function getAlbum(slug: string): Promise<AlbumPhoto[]> {
+  const { readdir } = await import('node:fs/promises');
+  const dir = path.join(POSTS_DIR, slug, 'album');
+
+  const files = (await readdir(dir).catch(() => [] as string[]))
+    .filter((f) => !f.startsWith('.') && IMAGE_RE.test(f))
+    .sort();
+  if (files.length === 0) return [];
+
+  const sharp = (await import('sharp')).default;
+  const summary = getPostSummary(slug);
+
+  return Promise.all(
+    files.map(async (file, i): Promise<AlbumPhoto> => {
+      const abs = path.join(dir, file);
+      const img = sharp(abs);
+      const meta = await img.metadata();
+      const blur = await img.clone().resize(12).webp({ quality: 40 }).toBuffer();
+
+      return {
+        src: `album/${file}`,
+        url: `/content/posts/${slug}/album/${file}`,
+        width: meta.width ?? 1600,
+        height: meta.height ?? 1200,
+        alt: `${summary?.title ?? slug} — foto ${i + 1}`,
+        blurDataURL: `data:image/webp;base64,${blur.toString('base64')}`,
       };
     }),
   );

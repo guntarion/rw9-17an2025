@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import { CalendarDays, Layers } from 'lucide-react';
+import { CalendarDays, Images, Layers, Play } from 'lucide-react';
 
 import { formatTanggal, kindLabel } from '@/lib/format';
 import { loadCardHtml } from '@/lib/content';
@@ -19,30 +19,46 @@ export default async function PostCard({ post }: { post: PostSummary }) {
     <article className="group overflow-hidden rounded-2xl border bg-card shadow-sm transition hover:shadow-md">
       <Link href={`/p/${post.slug}`} className="block">
         <div className="relative">
-          {post.cover.type === 'image' ? (
-            <div className="relative aspect-[4/5] bg-muted">
-              <Image
-                src={post.cover.url}
-                alt={post.title}
-                fill
-                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 380px"
-                className="object-cover transition duration-500 group-hover:scale-[1.02]"
-              />
-            </div>
-          ) : (
+          {post.cover.type === 'card' ? (
             <CardThumb
               html={coverHtml ?? ''}
               title={post.title}
               baseUrl={`/content/posts/${post.slug}/`}
             />
+          ) : (
+            <div className="relative aspect-[4/5] bg-muted">
+              {/* Cover video memakai posternya — MP4 tidak pernah dimuat di feed. */}
+              <Image
+                src={post.cover.type === 'video' ? post.cover.poster : post.cover.url}
+                alt={post.title}
+                fill
+                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 380px"
+                className="object-cover transition duration-500 group-hover:scale-[1.02]"
+              />
+              {post.cover.type === 'video' && (
+                <span className="absolute inset-0 flex items-center justify-center">
+                  <span className="flex h-12 w-12 items-center justify-center rounded-full bg-black/55 text-white backdrop-blur">
+                    <Play className="ml-0.5 h-5 w-5 fill-current" />
+                  </span>
+                </span>
+              )}
+            </div>
           )}
 
-          {post.slideCount > 1 && (
-            <span className="absolute right-3 top-3 flex items-center gap-1 rounded-full bg-black/60 px-2 py-1 text-xs font-medium text-white backdrop-blur">
-              <Layers className="h-3 w-3" />
-              {post.slideCount}
-            </span>
-          )}
+          <div className="absolute right-3 top-3 flex items-center gap-1.5">
+            {post.albumCount > 0 && (
+              <span className="flex items-center gap-1 rounded-full bg-black/60 px-2 py-1 text-xs font-medium text-white backdrop-blur">
+                <Images className="h-3 w-3" />
+                {post.albumCount}
+              </span>
+            )}
+            {post.slideCount > 1 && (
+              <span className="flex items-center gap-1 rounded-full bg-black/60 px-2 py-1 text-xs font-medium text-white backdrop-blur">
+                <Layers className="h-3 w-3" />
+                {post.slideCount}
+              </span>
+            )}
+          </div>
         </div>
       </Link>
 

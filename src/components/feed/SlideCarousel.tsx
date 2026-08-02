@@ -5,6 +5,7 @@ import { useCallback, useRef, useState } from 'react';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 
 import HtmlCard, { CARD_HEIGHT, CARD_WIDTH } from './HtmlCard';
+import VideoSlide from './VideoSlide';
 import { cn } from '@/lib/utils';
 import type { Slide } from '@/types/content';
 
@@ -60,14 +61,24 @@ export default function SlideCarousel({ slug, title, slides }: SlideCarouselProp
                 className="relative w-full bg-merah-800"
                 style={{ aspectRatio: `${CARD_WIDTH} / ${CARD_HEIGHT}` }}
               >
-                <Image
-                  src={slide.url}
-                  alt={slide.alt}
-                  fill
-                  sizes="(max-width: 768px) 100vw, 640px"
-                  className="object-contain"
-                  priority={i === 0}
-                />
+                {slide.type === 'video' ? (
+                  <VideoSlide
+                    url={slide.url}
+                    poster={slide.poster}
+                    alt={slide.alt}
+                    isActive={i === active}
+                    priority={i === 0}
+                  />
+                ) : (
+                  <Image
+                    src={slide.url}
+                    alt={slide.alt}
+                    fill
+                    sizes="(max-width: 768px) 100vw, 640px"
+                    className="object-contain"
+                    priority={i === 0}
+                  />
+                )}
               </div>
             )}
           </div>

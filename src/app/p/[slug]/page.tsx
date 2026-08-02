@@ -1,13 +1,14 @@
 import type { Metadata } from 'next';
+import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { CalendarDays, Clock } from 'lucide-react';
+import { ArrowRight, CalendarDays, Clock } from 'lucide-react';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 
 import ShareButtons from '@/components/feed/ShareButtons';
 import SlideCarousel, { type HydratedSlide } from '@/components/feed/SlideCarousel';
-import { getAllPosts, getPost, loadCardHtml } from '@/lib/content';
+import { getAlbum, getAllPosts, getPost, loadCardHtml } from '@/lib/content';
 import { formatTanggal, kindLabel } from '@/lib/format';
 import { site } from '@/lib/site';
 
@@ -36,7 +37,15 @@ export async function generateMetadata({
       title: post.title,
       description: post.excerpt,
       publishedTime: post.date,
-      images: post.ogImage ? [{ url: post.ogImage, width: 1080, height: 1350 }] : undefined,
+      images: post.ogImage
+        ? [
+            {
+              url: post.ogImage,
+              width: post.ogImageWidth ?? undefined,
+              height: post.ogImageHeight ?? undefined,
+            },
+          ]
+        : undefined,
     },
   };
 }
@@ -54,6 +63,10 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
       html: slide.type === 'card' ? await loadCardHtml(slug, slide) : undefined,
     })),
   );
+
+  // Album lengkap tinggal di halaman galeri; di sini cukup cuplikannya supaya
+  // halaman post tidak berubah jadi gulungan ratusan foto.
+  const albumTeaser = post.albumCount > 0 ? (await getAlbum(slug)).slice(0, 8) : [];
 
   const related = getAllPosts()
     .filter((p) => p.slug !== post.slug && p.tags.some((t) => post.tags.includes(t)))
@@ -90,6 +103,40 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
         <div className="prose-post mt-8">
           <ReactMarkdown remarkPlugins={[remarkGfm]}>{post.body}</ReactMarkdown>
         </div>
+      )}
+
+      {albumTeaser.length > 0 && (
+        <section className="mt-10">
+          <div className="mb-3 flex items-baseline justify-between gap-3">
+            <h2 className="font-display text-xl font-bold">Dokumentasi foto</h2>
+            <Link
+              href={`/galeri/${post.slug}`}
+              className="flex shrink-0 items-center gap-1 text-sm font-medium text-primary hover:underline"
+            >
+              Lihat {post.albumCount} foto
+              <ArrowRight className="h-4 w-4" />
+            </Link>
+          </div>
+
+          <Link href={`/galeri/${post.slug}`} className="grid grid-cols-4 gap-1 sm:gap-2">
+            {albumTeaser.map((photo) => (
+              <div
+                key={photo.src}
+                className="relative aspect-square overflow-hidden rounded-md bg-muted"
+              >
+                <Image
+                  src={photo.url}
+                  alt={photo.alt}
+                  fill
+                  sizes="(max-width: 640px) 25vw, 160px"
+                  placeholder="blur"
+                  blurDataURL={photo.blurDataURL}
+                  className="object-cover"
+                />
+              </div>
+            ))}
+          </Link>
+        </section>
       )}
 
       {post.tags.length > 0 && (

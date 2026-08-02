@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-12T02:31:29.277Z",
+  "generatedAt": "2026-08-02T07:14:19.972Z",
   "posts": [
     {
       "slug": "kalender-kegiatan",
@@ -18,8 +18,11 @@
         "url": "/content/posts/kalender-kegiatan/cards/01-kalender.html"
       },
       "slideCount": 2,
+      "albumCount": 0,
       "readingMinutes": 1,
-      "ogImage": "/content/posts/kalender-kegiatan/media/01-kalender.jpg"
+      "ogImage": "/content/posts/kalender-kegiatan/media/01-kalender.jpg",
+      "ogImageWidth": 1080,
+      "ogImageHeight": 1920
     },
     {
       "slug": "tema-hut-ri-81",
@@ -38,8 +41,71 @@
         "url": "/content/posts/tema-hut-ri-81/cards/01-tema.html"
       },
       "slideCount": 3,
+      "albumCount": 0,
       "readingMinutes": 1,
-      "ogImage": "/content/posts/tema-hut-ri-81/media/01-tema.jpg"
+      "ogImage": "/content/posts/tema-hut-ri-81/media/01-tema.jpg",
+      "ogImageWidth": 1080,
+      "ogImageHeight": 1920
+    },
+    {
+      "slug": "fun-volley-1-agustus",
+      "title": "Fun Volley Malam Pertama — 1 Agustus",
+      "date": "2026-08-01",
+      "kind": "dokumentasi",
+      "tags": [
+        "dokumentasi",
+        "lomba",
+        "olahraga",
+        "rt",
+        "fun-volley"
+      ],
+      "excerpt": "Babak awal Fun Volley antar-RT resmi bergulir di Taman Merak TK RT.05. Video sorotan dan 29 foto dokumentasi malam pertama.",
+      "pinned": false,
+      "cover": {
+        "type": "video",
+        "src": "media/01-highlight.mp4",
+        "url": "/content/posts/fun-volley-1-agustus/media/01-highlight.mp4",
+        "poster": "/content/posts/fun-volley-1-agustus/media/01-highlight.poster.jpg",
+        "width": 576,
+        "height": 1024,
+        "alt": "Fun Volley Malam Pertama — 1 Agustus"
+      },
+      "slideCount": 4,
+      "albumCount": 29,
+      "readingMinutes": 1,
+      "ogImage": "/content/posts/fun-volley-1-agustus/media/01-highlight.poster.jpg",
+      "ogImageWidth": 576,
+      "ogImageHeight": 1024
+    },
+    {
+      "slug": "tendangan-penalti-1-agustus",
+      "title": "Fun Penalty Ibu-ibu Malam Pertama — 1 Agustus",
+      "date": "2026-08-01",
+      "kind": "dokumentasi",
+      "tags": [
+        "dokumentasi",
+        "lomba",
+        "olahraga",
+        "ibu-ibu",
+        "rt"
+      ],
+      "excerpt": "Berdaster, menggiring bola, lalu menendang ke gawang kecil. Video sorotan babak awal Fun Penalty ibu-ibu di sekitar Grha RW IX.",
+      "pinned": false,
+      "cover": {
+        "type": "video",
+        "src": "media/01-highlight.mp4",
+        "url": "/content/posts/tendangan-penalti-1-agustus/media/01-highlight.mp4",
+        "poster": "/content/posts/tendangan-penalti-1-agustus/media/01-highlight.poster.jpg",
+        "width": 576,
+        "height": 1024,
+        "alt": "Fun Penalty Ibu-ibu Malam Pertama — 1 Agustus"
+      },
+      "slideCount": 1,
+      "albumCount": 0,
+      "readingMinutes": 1,
+      "ogImage": "/content/posts/tendangan-penalti-1-agustus/media/01-highlight.poster.jpg",
+      "ogImageWidth": 576,
+      "ogImageHeight": 1024
     },
     {
       "slug": "ketentuan-kupon-doorprize",
@@ -63,8 +129,11 @@
         "alt": "Ketentuan Kupon Doorprize"
       },
       "slideCount": 2,
+      "albumCount": 0,
       "readingMinutes": 1,
-      "ogImage": "/content/posts/ketentuan-kupon-doorprize/media/01-doorprize.jpg"
+      "ogImage": "/content/posts/ketentuan-kupon-doorprize/media/01-doorprize.jpg",
+      "ogImageWidth": 1080,
+      "ogImageHeight": 1920
     },
     {
       "slug": "panggung-gembira",
@@ -87,8 +156,11 @@
         "alt": "Panggung Gembira — Acara Puncak"
       },
       "slideCount": 2,
+      "albumCount": 0,
       "readingMinutes": 1,
-      "ogImage": "/content/posts/panggung-gembira/media/01-poster.jpg"
+      "ogImage": "/content/posts/panggung-gembira/media/01-poster.jpg",
+      "ogImageWidth": 1080,
+      "ogImageHeight": 1920
     },
     {
       "slug": "maskot-jalan-sehat",
@@ -112,8 +184,11 @@
         "alt": "Lomba Maskot & Jalan Sehat"
       },
       "slideCount": 4,
+      "albumCount": 0,
       "readingMinutes": 2,
-      "ogImage": "/content/posts/maskot-jalan-sehat/media/01-poster.jpg"
+      "ogImage": "/content/posts/maskot-jalan-sehat/media/01-poster.jpg",
+      "ogImageWidth": 1080,
+      "ogImageHeight": 1920
     },
     {
       "slug": "bazaar-stand-green-ukm",
@@ -137,8 +212,11 @@
         "alt": "Lomba Bazaar & Stand Green UKM"
       },
       "slideCount": 3,
+      "albumCount": 0,
       "readingMinutes": 1,
-      "ogImage": "/content/posts/bazaar-stand-green-ukm/media/01-poster.jpg"
+      "ogImage": "/content/posts/bazaar-stand-green-ukm/media/01-poster.jpg",
+      "ogImageWidth": 1080,
+      "ogImageHeight": 1920
     },
     {
       "slug": "lomba-seni-budaya",
@@ -161,8 +239,11 @@
         "alt": "Lomba Seni & Budaya"
       },
       "slideCount": 3,
+      "albumCount": 0,
       "readingMinutes": 1,
-      "ogImage": "/content/posts/lomba-seni-budaya/media/01-poster.jpg"
+      "ogImage": "/content/posts/lomba-seni-budaya/media/01-poster.jpg",
+      "ogImageWidth": 1080,
+      "ogImageHeight": 1920
     },
     {
       "slug": "lomba-fun-penalty-ibu-ibu",
@@ -186,8 +267,11 @@
         "alt": "Lomba Fun Penalty untuk Ibu-ibu"
       },
       "slideCount": 3,
+      "albumCount": 0,
       "readingMinutes": 1,
-      "ogImage": "/content/posts/lomba-fun-penalty-ibu-ibu/media/01-poster.jpg"
+      "ogImage": "/content/posts/lomba-fun-penalty-ibu-ibu/media/01-poster.jpg",
+      "ogImageWidth": 1080,
+      "ogImageHeight": 1920
     },
     {
       "slug": "lomba-fun-volley",
@@ -210,8 +294,11 @@
         "alt": "Lomba Fun Volley"
       },
       "slideCount": 3,
+      "albumCount": 0,
       "readingMinutes": 1,
-      "ogImage": "/content/posts/lomba-fun-volley/media/01-poster.jpg"
+      "ogImage": "/content/posts/lomba-fun-volley/media/01-poster.jpg",
+      "ogImageWidth": 1080,
+      "ogImageHeight": 1920
     },
     {
       "slug": "lomba-kebersihan-lingkungan",
@@ -234,21 +321,32 @@
         "alt": "Lomba Kebersihan Lingkungan"
       },
       "slideCount": 3,
+      "albumCount": 0,
       "readingMinutes": 1,
-      "ogImage": "/content/posts/lomba-kebersihan-lingkungan/media/01-poster.jpg"
+      "ogImage": "/content/posts/lomba-kebersihan-lingkungan/media/01-poster.jpg",
+      "ogImageWidth": 1080,
+      "ogImageHeight": 1920
     }
   ],
   "tags": [
     {
       "tag": "rt",
-      "count": 7
+      "count": 9
     },
     {
       "tag": "lomba",
-      "count": 6
+      "count": 8
+    },
+    {
+      "tag": "olahraga",
+      "count": 4
     },
     {
       "tag": "agenda",
+      "count": 2
+    },
+    {
+      "tag": "dokumentasi",
       "count": 2
     },
     {
@@ -256,11 +354,11 @@
       "count": 2
     },
     {
-      "tag": "jalan-sehat",
+      "tag": "ibu-ibu",
       "count": 2
     },
     {
-      "tag": "olahraga",
+      "tag": "jalan-sehat",
       "count": 2
     },
     {
@@ -280,7 +378,7 @@
       "count": 1
     },
     {
-      "tag": "ibu-ibu",
+      "tag": "fun-volley",
       "count": 1
     },
     {
