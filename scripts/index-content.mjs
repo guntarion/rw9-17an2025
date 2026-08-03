@@ -138,6 +138,19 @@ async function indexPost(slug) {
   const date = fm.date instanceof Date ? fm.date : new Date(fm.date);
   if (Number.isNaN(date.getTime())) fail(slug, `date tidak valid: ${fm.date}`);
 
+  /*
+   * Tanggal tampilan diambil dari teks frontmatter apa adanya, bukan dari
+   * `toISOString()`. YAML menafsirkan `2026-08-01` sebagai UTC tapi
+   * `2026-08-01 00:30` sebagai waktu lokal, sehingga konversi ke UTC bisa
+   * menggeser harinya — dan build di Vercel (UTC) akan menghasilkan tanggal
+   * berbeda dari build di mesin sendiri (WIB). Objek Date tetap dipakai untuk
+   * mengurutkan, karena di satu build semuanya ditafsirkan dengan cara sama.
+   */
+  const rawDate = raw.match(/^date:\s*(\S+)/m)?.[1] ?? '';
+  const displayDate = /^\d{4}-\d{2}-\d{2}$/.test(rawDate.slice(0, 10))
+    ? rawDate.slice(0, 10)
+    : date.toISOString().slice(0, 10);
+
   // Slide: pakai daftar eksplisit bila ada; kalau tidak, semua kartu lalu semua gambar.
   const cardFiles = (await listDir(path.join(dir, 'cards')))
     .filter((f) => f.endsWith('.html'))
@@ -207,7 +220,8 @@ async function indexPost(slug) {
     summary: {
       slug,
       title: String(fm.title ?? slug),
-      date: Number.isNaN(date.getTime()) ? '' : date.toISOString().slice(0, 10),
+      date: Number.isNaN(date.getTime()) ? '' : displayDate,
+      publishedAt: Number.isNaN(date.getTime()) ? '' : date.toISOString(),
       kind: fm.kind ?? 'pengumuman',
       tags: Array.isArray(fm.tags) ? fm.tags.map(String) : [],
       excerpt: String(fm.excerpt ?? ''),
@@ -246,8 +260,11 @@ async function main() {
   const posts = results
     .map((r) => r.summary)
     .sort((a, b) => {
+      // `pinned` masih dihormati, tapi sengaja jarang dipakai: ia tidak punya
+      // penanda visual di feed, jadi post yang disematkan hanya terlihat
+      // seperti urutan yang keliru. Selebihnya murni terbaru di atas.
       if (a.pinned !== b.pinned) return a.pinned ? -1 : 1;
-      return b.date.localeCompare(a.date);
+      return b.publishedAt.localeCompare(a.publishedAt) || a.slug.localeCompare(b.slug);
     });
 
   const tagCount = new Map();

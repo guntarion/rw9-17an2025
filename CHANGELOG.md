@@ -1,3 +1,17 @@
+## 2026-08-03 14:36:59
+
+fix: urutkan feed dari yang terbaru dan dukung jam terbit
+
+Post terbaru tidak muncul paling atas karena `kalender-kegiatan` dan `tema-hut-ri-81` disematkan, dan indexer menaruh semua post tersemat di atas sebelum membandingkan tanggal. Karena `pinned` tidak punya penanda visual apa pun di feed, itu terbaca sebagai urutan yang keliru, bukan sebagai fitur.
+
+- Lepas sematan pada kedua post tersebut. Mekanisme `pinned` tetap ada di kode untuk dipakai lagi nanti, sebaiknya dibarengi badge visual lebih dulu.
+- Tambah `publishedAt` (ISO lengkap) di manifest sebagai kunci pengurutan. Frontmatter kini menerima jam, mis. `date: 2026-08-01 21:30`, sehingga beberapa post pada hari yang sama punya urutan yang disengaja, bukan jatuh ke abjad slug. Tanggal yang ditampilkan tetap hanya tanggal.
+- Tambah tie-break berdasarkan slug agar urutan selalu deterministik.
+
+Sekalian menutup bug zona waktu yang belum sempat terlihat: YAML menafsirkan `2026-08-01` sebagai UTC tapi `2026-08-01 21:30` sebagai waktu lokal, sehingga tanggal tampilan yang diturunkan lewat `toISOString()` bisa bergeser sehari. Post berjam dini hari akan tampil beda antara build lokal (WIB) dan build Vercel (UTC). Tanggal tampilan sekarang diambil dari teks frontmatter apa adanya; sudah diverifikasi identik saat indexer dijalankan dengan TZ=UTC.
+
+---
+
 ## 2026-08-02 15:39:50
 
 feat: tambah galeri album foto dan slide video dokumentasi

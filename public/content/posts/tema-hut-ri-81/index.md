@@ -9,7 +9,7 @@ slides:
   - cards/01-tema.html
   - media/01-tema.jpg
   - media/02-ajakan.jpg
-pinned: true
+pinned: false
 ---
 
 ## Tema

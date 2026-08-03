@@ -8,7 +8,7 @@ cover: cards/01-kalender.html
 slides:
   - cards/01-kalender.html
   - media/01-kalender.jpg
-pinned: true
+pinned: false
 ---
 
 ## Rangkaian acara

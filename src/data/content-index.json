@@ -1,56 +1,11 @@
 {
-  "generatedAt": "2026-08-02T07:14:19.972Z",
+  "generatedAt": "2026-08-02T08:45:15.939Z",
   "posts": [
-    {
-      "slug": "kalender-kegiatan",
-      "title": "Kalender Kegiatan Agustus 2026",
-      "date": "2026-07-02",
-      "kind": "agenda",
-      "tags": [
-        "agenda",
-        "jadwal"
-      ],
-      "excerpt": "Seluruh rangkaian acara HUT RI ke-81 RW IX Rewwin, dari penilaian lingkungan sampai Panggung Gembira sebagai acara puncak.",
-      "pinned": true,
-      "cover": {
-        "type": "card",
-        "src": "cards/01-kalender.html",
-        "url": "/content/posts/kalender-kegiatan/cards/01-kalender.html"
-      },
-      "slideCount": 2,
-      "albumCount": 0,
-      "readingMinutes": 1,
-      "ogImage": "/content/posts/kalender-kegiatan/media/01-kalender.jpg",
-      "ogImageWidth": 1080,
-      "ogImageHeight": 1920
-    },
-    {
-      "slug": "tema-hut-ri-81",
-      "title": "Tema HUT RI ke-81 RW IX — Green Creative",
-      "date": "2026-07-01",
-      "kind": "pengumuman",
-      "tags": [
-        "tema",
-        "green-creative"
-      ],
-      "excerpt": "Melestarikan seni budaya, menggerakkan UMKM, dan menumbuhkan semangat gotong royong melalui kreativitas bahan alam dan daur ulang.",
-      "pinned": true,
-      "cover": {
-        "type": "card",
-        "src": "cards/01-tema.html",
-        "url": "/content/posts/tema-hut-ri-81/cards/01-tema.html"
-      },
-      "slideCount": 3,
-      "albumCount": 0,
-      "readingMinutes": 1,
-      "ogImage": "/content/posts/tema-hut-ri-81/media/01-tema.jpg",
-      "ogImageWidth": 1080,
-      "ogImageHeight": 1920
-    },
     {
       "slug": "fun-volley-1-agustus",
       "title": "Fun Volley Malam Pertama — 1 Agustus",
       "date": "2026-08-01",
+      "publishedAt": "2026-08-01T00:00:00.000Z",
       "kind": "dokumentasi",
       "tags": [
         "dokumentasi",
@@ -81,6 +36,7 @@
       "slug": "tendangan-penalti-1-agustus",
       "title": "Fun Penalty Ibu-ibu Malam Pertama — 1 Agustus",
       "date": "2026-08-01",
+      "publishedAt": "2026-08-01T00:00:00.000Z",
       "kind": "dokumentasi",
       "tags": [
         "dokumentasi",
@@ -111,6 +67,7 @@
       "slug": "ketentuan-kupon-doorprize",
       "title": "Ketentuan Kupon Doorprize",
       "date": "2026-07-10",
+      "publishedAt": "2026-07-10T00:00:00.000Z",
       "kind": "pengumuman",
       "tags": [
         "doorprize",
@@ -139,6 +96,7 @@
       "slug": "panggung-gembira",
       "title": "Panggung Gembira — Acara Puncak",
       "date": "2026-07-09",
+      "publishedAt": "2026-07-09T00:00:00.000Z",
       "kind": "agenda",
       "tags": [
         "agenda",
@@ -166,6 +124,7 @@
       "slug": "maskot-jalan-sehat",
       "title": "Lomba Maskot & Jalan Sehat",
       "date": "2026-07-08",
+      "publishedAt": "2026-07-08T00:00:00.000Z",
       "kind": "lomba",
       "tags": [
         "lomba",
@@ -194,6 +153,7 @@
       "slug": "bazaar-stand-green-ukm",
       "title": "Lomba Bazaar & Stand Green UKM",
       "date": "2026-07-07",
+      "publishedAt": "2026-07-07T00:00:00.000Z",
       "kind": "lomba",
       "tags": [
         "lomba",
@@ -222,6 +182,7 @@
       "slug": "lomba-seni-budaya",
       "title": "Lomba Seni & Budaya",
       "date": "2026-07-06",
+      "publishedAt": "2026-07-06T00:00:00.000Z",
       "kind": "lomba",
       "tags": [
         "lomba",
@@ -249,6 +210,7 @@
       "slug": "lomba-fun-penalty-ibu-ibu",
       "title": "Lomba Fun Penalty untuk Ibu-ibu",
       "date": "2026-07-05",
+      "publishedAt": "2026-07-05T00:00:00.000Z",
       "kind": "lomba",
       "tags": [
         "lomba",
@@ -277,6 +239,7 @@
       "slug": "lomba-fun-volley",
       "title": "Lomba Fun Volley",
       "date": "2026-07-04",
+      "publishedAt": "2026-07-04T00:00:00.000Z",
       "kind": "lomba",
       "tags": [
         "lomba",
@@ -304,6 +267,7 @@
       "slug": "lomba-kebersihan-lingkungan",
       "title": "Lomba Kebersihan Lingkungan",
       "date": "2026-07-03",
+      "publishedAt": "2026-07-03T00:00:00.000Z",
       "kind": "lomba",
       "tags": [
         "lomba",
@@ -324,6 +288,54 @@
       "albumCount": 0,
       "readingMinutes": 1,
       "ogImage": "/content/posts/lomba-kebersihan-lingkungan/media/01-poster.jpg",
+      "ogImageWidth": 1080,
+      "ogImageHeight": 1920
+    },
+    {
+      "slug": "kalender-kegiatan",
+      "title": "Kalender Kegiatan Agustus 2026",
+      "date": "2026-07-02",
+      "publishedAt": "2026-07-02T00:00:00.000Z",
+      "kind": "agenda",
+      "tags": [
+        "agenda",
+        "jadwal"
+      ],
+      "excerpt": "Seluruh rangkaian acara HUT RI ke-81 RW IX Rewwin, dari penilaian lingkungan sampai Panggung Gembira sebagai acara puncak.",
+      "pinned": false,
+      "cover": {
+        "type": "card",
+        "src": "cards/01-kalender.html",
+        "url": "/content/posts/kalender-kegiatan/cards/01-kalender.html"
+      },
+      "slideCount": 2,
+      "albumCount": 0,
+      "readingMinutes": 1,
+      "ogImage": "/content/posts/kalender-kegiatan/media/01-kalender.jpg",
+      "ogImageWidth": 1080,
+      "ogImageHeight": 1920
+    },
+    {
+      "slug": "tema-hut-ri-81",
+      "title": "Tema HUT RI ke-81 RW IX — Green Creative",
+      "date": "2026-07-01",
+      "publishedAt": "2026-07-01T00:00:00.000Z",
+      "kind": "pengumuman",
+      "tags": [
+        "tema",
+        "green-creative"
+      ],
+      "excerpt": "Melestarikan seni budaya, menggerakkan UMKM, dan menumbuhkan semangat gotong royong melalui kreativitas bahan alam dan daur ulang.",
+      "pinned": false,
+      "cover": {
+        "type": "card",
+        "src": "cards/01-tema.html",
+        "url": "/content/posts/tema-hut-ri-81/cards/01-tema.html"
+      },
+      "slideCount": 3,
+      "albumCount": 0,
+      "readingMinutes": 1,
+      "ogImage": "/content/posts/tema-hut-ri-81/media/01-tema.jpg",
       "ogImageWidth": 1080,
       "ogImageHeight": 1920
     }

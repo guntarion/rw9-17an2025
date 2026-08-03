@@ -58,7 +58,14 @@ export interface AlbumPhoto {
 export interface PostSummary {
   slug: string;
   title: string;
+  /** Tanggal untuk ditampilkan, `YYYY-MM-DD`. */
   date: string;
+  /**
+   * Waktu terbit lengkap (ISO) — dipakai untuk mengurutkan feed. Frontmatter
+   * boleh menulis jam (`date: 2026-08-01 21:30`); kalau hanya tanggal, jamnya
+   * 00:00 sehingga post pada hari yang sama tetap punya urutan yang pasti.
+   */
+  publishedAt: string;
   kind: PostKind;
   tags: string[];
   excerpt: string;
