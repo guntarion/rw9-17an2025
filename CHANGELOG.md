@@ -1,3 +1,26 @@
+## 2026-08-21 08:59:50
+
+feat: tambah 7 post dokumentasi Fun Volley, Fun Penalty, dan Seni & Budaya
+
+Memproses folder export WhatsApp tim dokumentasi (403 media, 624MB) dan
+memilah foto/video ke event yang benar berdasarkan penanda visual
+(gapura RT.06 + gawang kecil = penalti; banner RJK Rewwin + lapangan
+rumput = voli; aula + banner Lomba Seni & Budaya = event lain).
+
+Post baru (kind: dokumentasi), tiap post dengan video sorotan
+terkompresi (576x1024, poster otomatis) + album foto lengkap:
+- Fun Penalty & Fun Volley malam kedua, 2 Agustus
+- Fun Penalty & Fun Volley perempat final, 8 Agustus
+- Fun Penalty & Fun Volley semifinal, 9 Agustus (gabungan dokumentasi
+  9-10 Agustus, karena keduanya mendokumentasikan malam yang sama)
+- Panggung Seni & Budaya, 15 Agustus
+
+Total ~78MB konten baru (180 foto + 6 video highlight). Divalidasi
+dengan npm run index-content, npm run check, dan npm run build — semua
+lolos bersih.
+
+---
+
 ## 2026-08-03 14:36:59
 
 fix: urutkan feed dari yang terbaru dan dukung jam terbit
