@@ -1,6 +1,158 @@
 {
-  "generatedAt": "2026-08-21T01:00:05.467Z",
+  "generatedAt": "2026-09-03T05:51:10.743Z",
   "posts": [
+    {
+      "slug": "maskot-jalan-sehat-30-agustus",
+      "title": "Maskot & Jalan Sehat — Dokumentasi 30 Agustus",
+      "date": "2026-08-30",
+      "publishedAt": "2026-08-30T00:30:00.000Z",
+      "kind": "dokumentasi",
+      "tags": [
+        "dokumentasi",
+        "jalan-sehat",
+        "karnaval",
+        "rt"
+      ],
+      "excerpt": "Kostum adat penuh warna berbaris sepanjang jalan, disusul doorprize yang bikin panggung riuh — dokumentasi Gerak Jalan Gembira & Karnaval Kostum Adat UKM Green, Minggu pagi 30 Agustus 2026.",
+      "pinned": false,
+      "cover": {
+        "type": "video",
+        "src": "media/01-highlight.mp4",
+        "url": "/content/posts/maskot-jalan-sehat-30-agustus/media/01-highlight.mp4",
+        "poster": "/content/posts/maskot-jalan-sehat-30-agustus/media/01-highlight.poster.jpg",
+        "width": 576,
+        "height": 1024,
+        "alt": "Maskot & Jalan Sehat — Dokumentasi 30 Agustus"
+      },
+      "slideCount": 4,
+      "albumCount": 38,
+      "readingMinutes": 1,
+      "ogImage": "/content/posts/maskot-jalan-sehat-30-agustus/media/01-highlight.poster.jpg",
+      "ogImageWidth": 576,
+      "ogImageHeight": 1024
+    },
+    {
+      "slug": "panggung-gembira-29-agustus",
+      "title": "Panggung Gembira — Dokumentasi 29 Agustus",
+      "date": "2026-08-29",
+      "publishedAt": "2026-08-29T13:30:00.000Z",
+      "kind": "dokumentasi",
+      "tags": [
+        "dokumentasi",
+        "panggung-gembira",
+        "seni-budaya",
+        "rt"
+      ],
+      "excerpt": "Lampu panggung menyala, band dan tarian tradisional silih berganti tampil — dokumentasi Panggung Gembira Gebyar Kemerdekaan RW IX, Sabtu malam 29 Agustus 2026.",
+      "pinned": false,
+      "cover": {
+        "type": "video",
+        "src": "media/01-highlight.mp4",
+        "url": "/content/posts/panggung-gembira-29-agustus/media/01-highlight.mp4",
+        "poster": "/content/posts/panggung-gembira-29-agustus/media/01-highlight.poster.jpg",
+        "width": 848,
+        "height": 478,
+        "alt": "Panggung Gembira — Dokumentasi 29 Agustus"
+      },
+      "slideCount": 4,
+      "albumCount": 19,
+      "readingMinutes": 1,
+      "ogImage": "/content/posts/panggung-gembira-29-agustus/media/01-highlight.poster.jpg",
+      "ogImageWidth": 848,
+      "ogImageHeight": 478
+    },
+    {
+      "slug": "bazaar-29-agustus",
+      "title": "Bazaar & Stand Green UKM — Dokumentasi 29 Agustus",
+      "date": "2026-08-29",
+      "publishedAt": "2026-08-29T02:30:00.000Z",
+      "kind": "dokumentasi",
+      "tags": [
+        "dokumentasi",
+        "bazaar",
+        "ukm",
+        "rt"
+      ],
+      "excerpt": "Sebelas gerai RT berlomba tampil paling kreatif dan hijau — dokumentasi Bazaar & Stand Green UKM, Sabtu pagi 29 Agustus 2026.",
+      "pinned": false,
+      "cover": {
+        "type": "image",
+        "src": "media/02-highlight.jpg",
+        "url": "/content/posts/bazaar-29-agustus/media/02-highlight.jpg",
+        "width": 1600,
+        "height": 900,
+        "alt": "Bazaar & Stand Green UKM — Dokumentasi 29 Agustus"
+      },
+      "slideCount": 4,
+      "albumCount": 28,
+      "readingMinutes": 1,
+      "ogImage": "/content/posts/bazaar-29-agustus/media/01-highlight.poster.jpg",
+      "ogImageWidth": 478,
+      "ogImageHeight": 850
+    },
+    {
+      "slug": "fun-volley-22-agustus",
+      "title": "Fun Volley Final — 22-23 Agustus",
+      "date": "2026-08-22",
+      "publishedAt": "2026-08-22T15:30:00.000Z",
+      "kind": "dokumentasi",
+      "tags": [
+        "dokumentasi",
+        "lomba",
+        "olahraga",
+        "rt",
+        "fun-volley"
+      ],
+      "excerpt": "Rally-rally penentu juara di bawah lampu sorot lapangan RJK Rewwin — dokumentasi malam final Fun Volley antar-RT, 22-23 Agustus 2026.",
+      "pinned": false,
+      "cover": {
+        "type": "video",
+        "src": "media/01-highlight.mp4",
+        "url": "/content/posts/fun-volley-22-agustus/media/01-highlight.mp4",
+        "poster": "/content/posts/fun-volley-22-agustus/media/01-highlight.poster.jpg",
+        "width": 576,
+        "height": 1024,
+        "alt": "Fun Volley Final — 22-23 Agustus"
+      },
+      "slideCount": 4,
+      "albumCount": 19,
+      "readingMinutes": 1,
+      "ogImage": "/content/posts/fun-volley-22-agustus/media/01-highlight.poster.jpg",
+      "ogImageWidth": 576,
+      "ogImageHeight": 1024
+    },
+    {
+      "slug": "fun-penalty-22-agustus",
+      "title": "Fun Penalty Ibu-ibu Final — 22-23 Agustus",
+      "date": "2026-08-22",
+      "publishedAt": "2026-08-22T15:15:00.000Z",
+      "kind": "dokumentasi",
+      "tags": [
+        "dokumentasi",
+        "lomba",
+        "olahraga",
+        "ibu-ibu",
+        "rt",
+        "fun-penalty"
+      ],
+      "excerpt": "Daster warna-warni, tendangan penuh perhitungan, dan tepuk tangan panjang di gapura RT.06 — inilah malam final Fun Penalty Ibu-ibu, 22-23 Agustus 2026.",
+      "pinned": false,
+      "cover": {
+        "type": "video",
+        "src": "media/01-highlight.mp4",
+        "url": "/content/posts/fun-penalty-22-agustus/media/01-highlight.mp4",
+        "poster": "/content/posts/fun-penalty-22-agustus/media/01-highlight.poster.jpg",
+        "width": 576,
+        "height": 1024,
+        "alt": "Fun Penalty Ibu-ibu Final — 22-23 Agustus"
+      },
+      "slideCount": 4,
+      "albumCount": 28,
+      "readingMinutes": 1,
+      "ogImage": "/content/posts/fun-penalty-22-agustus/media/01-highlight.poster.jpg",
+      "ogImageWidth": 576,
+      "ogImageHeight": 1024
+    },
     {
       "slug": "lomba-seni-budaya-15-agustus",
       "title": "Panggung Seni & Budaya — Dokumentasi 15 Agustus",
@@ -555,27 +707,39 @@
   "tags": [
     {
       "tag": "rt",
-      "count": 16
+      "count": 21
     },
     {
       "tag": "lomba",
+      "count": 16
+    },
+    {
+      "tag": "dokumentasi",
       "count": 14
     },
     {
       "tag": "olahraga",
-      "count": 10
-    },
-    {
-      "tag": "dokumentasi",
-      "count": 9
+      "count": 12
     },
     {
       "tag": "ibu-ibu",
-      "count": 5
+      "count": 6
     },
     {
       "tag": "fun-volley",
-      "count": 4
+      "count": 5
+    },
+    {
+      "tag": "jalan-sehat",
+      "count": 3
+    },
+    {
+      "tag": "panggung-gembira",
+      "count": 3
+    },
+    {
+      "tag": "seni-budaya",
+      "count": 3
     },
     {
       "tag": "agenda",
@@ -586,19 +750,11 @@
       "count": 2
     },
     {
-      "tag": "jalan-sehat",
-      "count": 2
-    },
-    {
-      "tag": "panggung-gembira",
-      "count": 2
-    },
-    {
-      "tag": "seni-budaya",
-      "count": 2
-    },
-    {
       "tag": "acara-puncak",
+      "count": 1
+    },
+    {
+      "tag": "bazaar",
       "count": 1
     },
     {
@@ -610,7 +766,15 @@
       "count": 1
     },
     {
+      "tag": "fun-penalty",
+      "count": 1
+    },
+    {
       "tag": "jadwal",
+      "count": 1
+    },
+    {
+      "tag": "karnaval",
       "count": 1
     },
     {
@@ -619,6 +783,10 @@
     },
     {
       "tag": "tema",
+      "count": 1
+    },
+    {
+      "tag": "ukm",
       "count": 1
     },
     {

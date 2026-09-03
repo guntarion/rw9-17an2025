@@ -1,3 +1,18 @@
+## 2026-09-03 13:14:52
+
+feat: tambah 5 post dokumentasi final lomba dan puncak acara Agustus
+
+- fun-volley-22-agustus & fun-penalty-22-agustus: dokumentasi malam final
+  22-23 Agustus, digabung dari batch backfill WhatsApp yang diklasifikasi
+  ulang berdasarkan konten visual (bukan tanggal kirim)
+- bazaar-29-agustus: dokumentasi Bazaar & Stand Green UKM Sabtu pagi
+- panggung-gembira-29-agustus: dokumentasi panggung malam Gebyar Kemerdekaan
+- maskot-jalan-sehat-30-agustus: dokumentasi karnaval kostum & doorprize
+  Minggu pagi
+- regenerate src/data/content-index.json (24 post total)
+
+---
+
 ## 2026-08-21 08:59:50
 
 feat: tambah 7 post dokumentasi Fun Volley, Fun Penalty, dan Seni & Budaya
