@@ -3,10 +3,10 @@ title: Fun Volley Malam Pertama — 1 Agustus
 date: 2026-08-01
 kind: dokumentasi
 tags: [dokumentasi, lomba, olahraga, rt, fun-volley]
-excerpt: "Babak awal Fun Volley antar-RT resmi bergulir di Taman Merak TK RT.05. Video sorotan dan 29 foto dokumentasi malam pertama."
-cover: media/01-highlight.mp4
+excerpt: "Babak awal Fun Volley antar-RT resmi bergulir di Taman Merak TK RT.05. 29 foto dokumentasi malam pertama."
+cover: media/01-highlight.jpg
 slides:
-  - media/01-highlight.mp4
+  - media/01-highlight.jpg
   - media/02-highlight.jpg
   - media/03-highlight.jpg
   - media/04-highlight.jpg

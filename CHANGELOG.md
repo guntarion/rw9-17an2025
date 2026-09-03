@@ -1,3 +1,15 @@
+## 2026-09-03 14:11:42
+
+fix: cabut video ber-caption produksi pihak lain dan perbaiki cover blur
+
+- fun-volley-1-agustus: video highlight ternyata cuplikan sudah diedit
+  pihak lain dengan caption "VOLLY RW 9 PERUM REWWIN" pada detik ke-3 —
+  dicabut, cover diganti foto aksi tajam dari album
+- panggung-gembira-29-agustus: poster video cover blur, generate ulang
+  dari frame yang tajam (detik ke-3)
+
+---
+
 ## 2026-09-03 13:14:52
 
 feat: tambah 5 post dokumentasi final lomba dan puncak acara Agustus

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-09-03T05:51:10.743Z",
+  "generatedAt": "2026-09-03T07:11:25.426Z",
   "posts": [
     {
       "slug": "maskot-jalan-sehat-30-agustus",
@@ -378,23 +378,22 @@
         "rt",
         "fun-volley"
       ],
-      "excerpt": "Babak awal Fun Volley antar-RT resmi bergulir di Taman Merak TK RT.05. Video sorotan dan 29 foto dokumentasi malam pertama.",
+      "excerpt": "Babak awal Fun Volley antar-RT resmi bergulir di Taman Merak TK RT.05. 29 foto dokumentasi malam pertama.",
       "pinned": false,
       "cover": {
-        "type": "video",
-        "src": "media/01-highlight.mp4",
-        "url": "/content/posts/fun-volley-1-agustus/media/01-highlight.mp4",
-        "poster": "/content/posts/fun-volley-1-agustus/media/01-highlight.poster.jpg",
-        "width": 576,
-        "height": 1024,
+        "type": "image",
+        "src": "media/01-highlight.jpg",
+        "url": "/content/posts/fun-volley-1-agustus/media/01-highlight.jpg",
+        "width": 1600,
+        "height": 1205,
         "alt": "Fun Volley Malam Pertama — 1 Agustus"
       },
       "slideCount": 4,
       "albumCount": 29,
       "readingMinutes": 1,
-      "ogImage": "/content/posts/fun-volley-1-agustus/media/01-highlight.poster.jpg",
-      "ogImageWidth": 576,
-      "ogImageHeight": 1024
+      "ogImage": "/content/posts/fun-volley-1-agustus/media/01-highlight.jpg",
+      "ogImageWidth": 1600,
+      "ogImageHeight": 1205
     },
     {
       "slug": "tendangan-penalti-1-agustus",
